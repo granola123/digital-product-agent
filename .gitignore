@@ -22,3 +22,9 @@ products/book/
 # per-country sellable export PDFs (rebuild anytime with
 # scripts/export_country_pdfs.py + agent-browser; ~150MB combined)
 products/*/exports/
+
+# compressed bundle PDFs + Etsy-upload-ready zips (rebuild anytime with
+# scripts/compress_pdf_for_bundle.py + scripts/package_bundle_zips.py;
+# ~92MB compressed / ~72MB zipped)
+products/bundle/compressed/
+products/bundle/zips/

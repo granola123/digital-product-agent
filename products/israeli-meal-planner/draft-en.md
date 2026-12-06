@@ -1,6 +1,6 @@
 # Taste of Israel — 7-Day Meal Plan & Recipe Card Bundle
 
-One of the cuisine packs in the International Food Recipe Collection launch bundle (Bundle 27). Digital download bundle (PDF + Notion). English content for the Etsy/global market.
+One of the cuisine packs in the International Food Recipe Collection launch bundle (Bundle 27). Digital download bundle (PDF). English content for the Etsy/global market.
 
 ## Weekly Dinner Plan
 
@@ -264,16 +264,16 @@ All ingredient tables below are scaled for 1 / 2 / 3 / 4 servings.
 ## Design Spec
 
 - **Palette:** Mediterranean-market warmth — a deep Mediterranean-blue primary (`#1F5C6E`), a warm sand/paprika secondary (`#C67C3E`), and a pomegranate-red accent (`#A13B4C`) used sparingly (small tags, sparing highlights), against warm parchment-cream card paper. Modern/minimal execution — no clichéd stock "ethnic" clipart.
-- **Format:** PDF (print-ready + GoodNotes/iPad-annotatable with clickable tabs) and a parallel Notion template
+- **Format:** PDF (print-ready + GoodNotes/iPad-annotatable with clickable tabs)
 - **Layout:** card-grid recipe pages, iconized ingredient tags, consistent header/footer system across all pages
 
 ## Etsy Listing Copy
 
-**Title:** Israeli Recipe Meal Planner | Weekly Dinner Plan & Grocery List Printable | Digital Download PDF + Notion Template
+**Title:** Israeli Recipe Meal Planner | Weekly Dinner Plan & Grocery List Printable | Digital Download PDF
 
-**Tags:** israeli recipes, meal planner printable, weekly meal plan, grocery list printable, digital download, notion template, middle eastern recipes, dinner planner, recipe cards, printable planner
+**Tags:** israeli recipes, meal planner printable, weekly meal plan, grocery list printable, digital download, middle eastern recipes, dinner planner, recipe cards, printable planner
 
 **Description draft:**
-> Bring the flavors of Israel to your weekly dinner routine. This digital bundle includes a 7-day dinner plan, a categorized grocery list, and 8 recipe cards for classic Israeli dishes — from Shakshuka to Falafel to Jerusalem Mixed Grill. Delivered as a print-ready PDF (with clickable tabs for GoodNotes/iPad) and a Notion template. Instant digital download, no physical item shipped.
+> Bring the flavors of Israel to your weekly dinner routine. This digital bundle includes a 7-day dinner plan, a categorized grocery list, and 8 recipe cards for classic Israeli dishes — from Shakshuka to Falafel to Jerusalem Mixed Grill. Delivered as a print-ready PDF (with clickable tabs for GoodNotes/iPad). Instant digital download, no physical item shipped.
 
 **Suggested price:** $7–9 (validate against 5–10 comparable Etsy listings manually before finalizing — Etsy blocks automated price scraping)

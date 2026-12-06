@@ -1,6 +1,6 @@
 # Taste of Hungary — 7-Day Meal Plan & Recipe Card Bundle
 
-One of the cuisine packs in the International Food Recipe Collection launch bundle (Bundle 40). Digital download bundle (PDF + Notion). English content for the Etsy/global market.
+One of the cuisine packs in the International Food Recipe Collection launch bundle (Bundle 40). Digital download bundle (PDF). English content for the Etsy/global market.
 
 ## Weekly Dinner Plan
 
@@ -296,16 +296,16 @@ Cubes of cocoa and walnut sponge cake, soaked in rum syrup and layered with vani
 ## Design Spec
 
 - **Palette:** A genuine Hungarian palette, retinted from scratch for this bundle — paprika-red primary (`#B8391F`, used most, e.g. card rims and price tag), a Tokaji golden-amber secondary (`#B8862F`, alternates with the paprika-red on card rims), and a muted dill/herb-green accent (`#5F7A4E`, used sparingly, e.g. "easy" tags) — against warm cream card paper. Modern/minimal execution — no clichéd stock "folk embroidery" clipart.
-- **Format:** PDF (print-ready + GoodNotes/iPad-annotatable with clickable tabs) and a parallel Notion template
+- **Format:** PDF (print-ready + GoodNotes/iPad-annotatable with clickable tabs)
 - **Layout:** card-grid recipe pages, iconized ingredient tags, consistent header/footer system across all pages
 
 ## Etsy Listing Copy
 
-**Title:** Hungarian Recipe Meal Planner | Weekly Dinner Plan & Grocery List Printable | Digital Download PDF + Notion Template
+**Title:** Hungarian Recipe Meal Planner | Weekly Dinner Plan & Grocery List Printable | Digital Download PDF
 
-**Tags:** hungarian recipes, meal planner printable, weekly meal plan, grocery list printable, digital download, notion template, goulash recipe, dinner planner, recipe cards, printable planner
+**Tags:** hungarian recipes, meal planner printable, weekly meal plan, grocery list printable, digital download, goulash recipe, dinner planner, recipe cards, printable planner
 
 **Description draft:**
-> Bring a week of real Hungarian home cooking to your table. This digital bundle serves up a 7-day dinner plan built around beloved Hungarian classics — deep paprika-red Gulyás (beef goulash), silky Chicken Paprikash with hand-pinched nokedli dumplings, slow-braised Töltött Káposzta (stuffed cabbage), and the showstopping Hortobágyi Palacsinta (savory meat-filled crêpes). Includes a categorized grocery list and 8 illustrated recipe cards, scaled from 1 to 4 servings, plus a bonus Somlói Galuska (Hungarian trifle) recipe. Delivered as a print-ready PDF (with clickable tabs for GoodNotes/iPad) and a Notion template. Instant digital download, no physical item shipped. Real Hungarian flavor, weeknight-doable at home.
+> Bring a week of real Hungarian home cooking to your table. This digital bundle serves up a 7-day dinner plan built around beloved Hungarian classics — deep paprika-red Gulyás (beef goulash), silky Chicken Paprikash with hand-pinched nokedli dumplings, slow-braised Töltött Káposzta (stuffed cabbage), and the showstopping Hortobágyi Palacsinta (savory meat-filled crêpes). Includes a categorized grocery list and 8 illustrated recipe cards, scaled from 1 to 4 servings, plus a bonus Somlói Galuska (Hungarian trifle) recipe. Delivered as a print-ready PDF (with clickable tabs for GoodNotes/iPad). Instant digital download, no physical item shipped. Real Hungarian flavor, weeknight-doable at home.
 
 **Suggested price:** $7–9 (validate against 5–10 comparable Etsy listings manually before finalizing — this is a starting hypothesis, not a final decision; Etsy blocks automated price scraping so use the price-research worksheet to confirm)

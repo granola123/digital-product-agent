@@ -1,6 +1,6 @@
 # Taste of Brazil — 7-Day Meal Plan & Recipe Card Bundle
 
-One of a growing set of cuisine packs in the International Food Recipe Collection launch bundle. Digital download bundle (PDF + Notion). English content for the Etsy/global market.
+One of a growing set of cuisine packs in the International Food Recipe Collection launch bundle. Digital download bundle (PDF). English content for the Etsy/global market.
 
 **A note on ingredients:** most of this week is built from a regular supermarket cart, but a few dishes lean on Brazilian pantry staples that aren't universal — **cassava flour** (farinha de mandioca, for farofa), **fresh cassava/yuca root** (for Bobó de Camarão), and **dendê (palm) oil** (an optional traditional finish for Moqueca and Bobó). All three are usually easy to find at a Latin American/international grocery store or the international aisle of a larger supermarket; dendê oil is genuinely optional and every recipe below gives a regular-olive-oil substitute. We're flagging this honestly rather than pretending every ingredient here lives on a plain suburban supermarket shelf — it doesn't, and pretending otherwise sets buyers up to be annoyed mid-shop.
 
@@ -219,16 +219,16 @@ All ingredient tables below are scaled for 1 / 2 / 3 / 4 servings.
 ## Design Spec
 
 - **Palette:** deep coffee-brown ink, a bright sun-washed yellow paper/gold accent, a Bahia-clay terracotta, and a saturated Amazon-forest green — drawn from Brazil's flag colors (yellow + green), the red clay soil of Bahia where moqueca originates, and Brazil's coffee-growing heritage, rather than literal carnival-feather or beach clip art. Deliberately distinct from the rest of the series: the turmeric accent here is a true vivid sun-yellow (not a muted gold), and the lemongrass accent is a deep saturated forest green (not a muted olive) — no other pack in the collection combines those two.
-- **Format:** PDF (print-ready + GoodNotes/iPad-annotatable with clickable tabs) and a parallel Notion template
+- **Format:** PDF (print-ready + GoodNotes/iPad-annotatable with clickable tabs)
 - **Layout:** card-grid recipe pages, iconized ingredient tags, consistent header/footer system across all pages — same layout system as the rest of the series so all packs read as a matched collection.
 
 ## Etsy Listing Copy
 
-**Title:** Brazilian Recipe Meal Planner | Weekly Dinner Plan & Grocery List Printable | Digital Download PDF + Notion Template
+**Title:** Brazilian Recipe Meal Planner | Weekly Dinner Plan & Grocery List Printable | Digital Download PDF
 
-**Tags:** brazilian recipes, meal planner printable, weekly meal plan, grocery list printable, digital download, notion template, south american recipes, dinner planner, recipe cards, printable planner
+**Tags:** brazilian recipes, meal planner printable, weekly meal plan, grocery list printable, digital download, south american recipes, dinner planner, recipe cards, printable planner
 
 **Description draft:**
-> Bring the bold, sunny flavors of Brazil to your weekly dinner routine. This digital bundle includes a 7-day dinner plan, a categorized grocery list, and 8 recipe cards for classic Brazilian dishes — from a weeknight-simplified Feijoada and coconutty Moqueca de Peixe to Picanha na Chapa with Farofa, Frango à Passarinho, Bobó de Camarão, Strogonoff de Frango, Galinhada, and a bonus Brigadeiro recipe for dessert. Delivered as a print-ready PDF (with clickable tabs for GoodNotes/iPad) and a Notion template. Instant digital download, no physical item shipped. Note: a couple of ingredients (cassava flour, fresh cassava root) are easiest to find at a Latin American/international grocery store or online.
+> Bring the bold, sunny flavors of Brazil to your weekly dinner routine. This digital bundle includes a 7-day dinner plan, a categorized grocery list, and 8 recipe cards for classic Brazilian dishes — from a weeknight-simplified Feijoada and coconutty Moqueca de Peixe to Picanha na Chapa with Farofa, Frango à Passarinho, Bobó de Camarão, Strogonoff de Frango, Galinhada, and a bonus Brigadeiro recipe for dessert. Delivered as a print-ready PDF (with clickable tabs for GoodNotes/iPad). Instant digital download, no physical item shipped. Note: a couple of ingredients (cassava flour, fresh cassava root) are easiest to find at a Latin American/international grocery store or online.
 
 **Suggested price:** $7–9 (validate against 5–10 comparable Etsy listings manually before finalizing — Etsy blocks automated price scraping)

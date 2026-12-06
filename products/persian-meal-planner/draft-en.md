@@ -1,6 +1,6 @@
 # Taste of Iran (Persian) — 7-Day Meal Plan & Recipe Card Bundle
 
-One of the cuisine packs in the International Food Recipe Collection launch bundle (Bundle 28). Digital download bundle (PDF + Notion). English content for the Etsy/global market.
+One of the cuisine packs in the International Food Recipe Collection launch bundle (Bundle 28). Digital download bundle (PDF). English content for the Etsy/global market.
 
 ## Weekly Dinner Plan
 
@@ -275,16 +275,16 @@ Rice cooked down for the better part of an hour until it dissolves into a glossy
 ## Design Spec
 
 - **Palette:** A genuine Persian palette, chosen deliberately for this bundle — deep Persian turquoise `#1D7A78` (the color of mosque tilework, used as the primary accent), saffron gold `#D8A73A` (alternates with turquoise on card rims and "medium" tags), and deep pomegranate/ruby `#9E2B3E` (used sparingly for the "easy" tag accent). Set against warm parchment-cream card paper and a dark ink-blue stage background. Modern/minimal execution — no clichéd stock "Persian rug" clipart.
-- **Format:** PDF (print-ready + GoodNotes/iPad-annotatable with clickable tabs) and a parallel Notion template
+- **Format:** PDF (print-ready + GoodNotes/iPad-annotatable with clickable tabs)
 - **Layout:** card-grid recipe pages, iconized ingredient tags, consistent header/footer system across all pages
 
 ## Etsy Listing Copy
 
-**Title:** Persian Recipe Meal Planner | Iran Weekly Dinner Plan & Grocery List Printable | Digital Download PDF + Notion Template
+**Title:** Persian Recipe Meal Planner | Iran Weekly Dinner Plan & Grocery List Printable | Digital Download PDF
 
-**Tags:** persian recipes, iranian food, meal planner printable, weekly meal plan, grocery list printable, digital download, notion template, middle eastern recipes, dinner planner, recipe cards
+**Tags:** persian recipes, iranian food, meal planner printable, weekly meal plan, grocery list printable, digital download, middle eastern recipes, dinner planner, recipe cards
 
 **Description draft:**
-> Bring the flavors of Iran to your weekly dinner table — saffron-gilded rice, walnuts simmered low and slow into a glossy pomegranate stew, and herb-stuffed frittata studded with ruby barberries. This digital bundle includes a 7-day dinner plan, a categorized grocery list, and 8 recipe cards for classic Persian dishes — from smoky Joojeh Kabab to the deeply savory national stew Ghormeh Sabzi to a showstopping Tahchin rice cake. Every recipe is scaled for 1-4 servings and written for real weeknight cooking — restaurant-quality Persian flavor without a restaurant's prep list. Delivered as a print-ready PDF (with clickable tabs for GoodNotes/iPad) and a Notion template. Instant digital download, no physical item shipped.
+> Bring the flavors of Iran to your weekly dinner table — saffron-gilded rice, walnuts simmered low and slow into a glossy pomegranate stew, and herb-stuffed frittata studded with ruby barberries. This digital bundle includes a 7-day dinner plan, a categorized grocery list, and 8 recipe cards for classic Persian dishes — from smoky Joojeh Kabab to the deeply savory national stew Ghormeh Sabzi to a showstopping Tahchin rice cake. Every recipe is scaled for 1-4 servings and written for real weeknight cooking — restaurant-quality Persian flavor without a restaurant's prep list. Delivered as a print-ready PDF (with clickable tabs for GoodNotes/iPad). Instant digital download, no physical item shipped.
 
 **Suggested price:** $7–9 (hypothesis only — validate against 5–10 comparable Etsy listings manually using the price-research worksheet before finalizing; Etsy blocks automated price scraping)

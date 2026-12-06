@@ -1,6 +1,6 @@
 # Taste of France — 7-Day Meal Plan & Recipe Card Bundle
 
-One of a growing set of cuisine packs in the International Food Recipe Collection launch bundle. Digital download bundle (PDF + Notion). English content for the Etsy/global market.
+One of a growing set of cuisine packs in the International Food Recipe Collection launch bundle. Digital download bundle (PDF). English content for the Etsy/global market.
 
 ## Weekly Dinner Plan
 
@@ -272,16 +272,16 @@ All ingredient tables below are scaled for 1 / 2 / 3 / 4 servings.
 
 - **Palette — "Bistro & Burgundy":** a warm parchment-cream ground (`--paper #F0E6D2`, card surface `--enamel #F7F1E3` with hairline `--enamel-line #E8DCC0`) carries a deep Bordeaux/Burgundy wine-red as the primary accent (`--chili #6E1F2E`, deep `#4A1420`) — a nod to the red wine in Coq au Vin and Beef Bourguignon — paired with a brass/mustard-gold secondary accent (`--turmeric #C79A3D`, deep `#9C7526`) evoking bistro fixtures and golden pastry crusts, and a dusty French-blue tertiary accent (`--lemongrass #5F6B95`, deep `#3F4868`) recalling zinc bar counters and enamelware. A deep aubergine-plum (`--ink-2 #2A1F30`) anchors dark surfaces, near-black warm charcoal (`--ink #1C1815`) is body text, and a soft lavender-mist highlight (`--mist #A99BC4`) nods to Provence lavender fields without leaning on literal Eiffel-Tower/beret clip art. (CSS variable names carried over from the shared template use spice-pack labels like `--chili`/`--turmeric`/`--lemongrass` — those are just inherited token names, not a themeing choice; the actual hex values above are the France-specific palette.)
 - **Typography:** Fraunces Display for headings (serif, editorial), Work Sans for body copy, IBM Plex Mono for labels/tags/numerics — same three-font system as the rest of the series so all packs read as a matched collection.
-- **Format:** PDF (print-ready + GoodNotes/iPad-annotatable with clickable tabs) and a parallel Notion template
+- **Format:** PDF (print-ready + GoodNotes/iPad-annotatable with clickable tabs)
 - **Layout:** card-grid recipe pages, iconized ingredient tags, consistent header/footer system across all pages.
 
 ## Etsy Listing Copy
 
-**Title:** French Recipe Meal Planner | Weekly Dinner Plan & Grocery List Printable | Digital Download PDF + Notion Template
+**Title:** French Recipe Meal Planner | Weekly Dinner Plan & Grocery List Printable | Digital Download PDF
 
-**Tags:** french recipes, meal planner printable, weekly meal plan, grocery list printable, digital download, notion template, bistro recipes, dinner planner, recipe cards, printable planner
+**Tags:** french recipes, meal planner printable, weekly meal plan, grocery list printable, digital download, bistro recipes, dinner planner, recipe cards, printable planner
 
 **Description draft:**
-> Bring the flavors of France to your weekly dinner routine. This digital bundle includes a 7-day dinner plan, a categorized grocery list, and 8 recipe cards for classic French dishes — from Coq au Vin and Beef Bourguignon to Ratatouille, Quiche Lorraine, and Croque Monsieur, plus a Crème Brûlée bonus. Delivered as a print-ready PDF (with clickable tabs for GoodNotes/iPad) and a Notion template. Instant digital download, no physical item shipped.
+> Bring the flavors of France to your weekly dinner routine. This digital bundle includes a 7-day dinner plan, a categorized grocery list, and 8 recipe cards for classic French dishes — from Coq au Vin and Beef Bourguignon to Ratatouille, Quiche Lorraine, and Croque Monsieur, plus a Crème Brûlée bonus. Delivered as a print-ready PDF (with clickable tabs for GoodNotes/iPad). Instant digital download, no physical item shipped.
 
 **Suggested price:** $7–9 (validate against 5–10 comparable Etsy listings manually before finalizing — Etsy blocks automated price scraping)

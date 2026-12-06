@@ -1,6 +1,6 @@
 # Taste of Louisiana — Cajun & Creole — 7-Day Meal Plan & Recipe Card Bundle
 
-One of the cuisine packs in the International Food Recipe Collection launch bundle (Bundle 31). Digital download bundle (PDF + Notion). English content for the Etsy/global market.
+One of the cuisine packs in the International Food Recipe Collection launch bundle (Bundle 31). Digital download bundle (PDF). English content for the Etsy/global market.
 
 ## Weekly Dinner Plan
 
@@ -295,16 +295,16 @@ All ingredient tables below are scaled for 1 / 2 / 3 / 4 servings.
 ## Design Spec
 
 - **Palette:** genuine Cajun/Creole warmth built from scratch for this bundle — a deep roux-brown red (`#8C2E12`) as the primary accent (evokes a slow-cooked dark roux and a char-kissed blackened crust), a Mardi Gras mustard-gold (`#C9971E`) as the secondary/gold accent, and a muted Mardi Gras bayou-green (`#4F7A3D`) used sparingly for "easy" tags. Modern/minimal execution — no clichéd stock "Southern" clipart.
-- **Format:** PDF (print-ready + GoodNotes/iPad-annotatable with clickable tabs) and a parallel Notion template
+- **Format:** PDF (print-ready + GoodNotes/iPad-annotatable with clickable tabs)
 - **Layout:** card-grid recipe pages, iconized ingredient tags, consistent header/footer system across all pages
 
 ## Etsy Listing Copy
 
-**Title:** Cajun & Creole Recipe Meal Planner | Louisiana Gumbo, Jambalaya & Étouffée Weekly Dinner Plan + Grocery List | Digital Download PDF + Notion Template
+**Title:** Cajun & Creole Recipe Meal Planner | Louisiana Gumbo, Jambalaya & Étouffée Weekly Dinner Plan + Grocery List | Digital Download PDF
 
-**Tags:** cajun recipes, creole recipes, louisiana meal planner, gumbo recipe printable, meal planner printable, weekly meal plan, grocery list printable, digital download, notion template, dinner planner
+**Tags:** cajun recipes, creole recipes, louisiana meal planner, gumbo recipe printable, meal planner printable, weekly meal plan, grocery list printable, digital download, dinner planner
 
 **Description draft:**
-> Bring the smoky, soul-warming flavors of New Orleans to your weekly dinner table. This digital bundle serves up a 7-day dinner plan, a categorized grocery list, and 8 recipe cards for real Louisiana classics — a dark-roux Shrimp & Sausage Gumbo, a one-pot Chicken & Andouille Jambalaya, peppery Blackened Catfish, a silky Shrimp Étouffée, a crackling-crisp Fried Shrimp Po'boy, and a bonus batch of powdered-sugar Beignets to finish. Restaurant-quality, weeknight-doable, no specialty equipment required. Delivered as a print-ready PDF (with clickable tabs for GoodNotes/iPad) and a Notion template. Instant digital download, no physical item shipped.
+> Bring the smoky, soul-warming flavors of New Orleans to your weekly dinner table. This digital bundle serves up a 7-day dinner plan, a categorized grocery list, and 8 recipe cards for real Louisiana classics — a dark-roux Shrimp & Sausage Gumbo, a one-pot Chicken & Andouille Jambalaya, peppery Blackened Catfish, a silky Shrimp Étouffée, a crackling-crisp Fried Shrimp Po'boy, and a bonus batch of powdered-sugar Beignets to finish. Restaurant-quality, weeknight-doable, no specialty equipment required. Delivered as a print-ready PDF (with clickable tabs for GoodNotes/iPad). Instant digital download, no physical item shipped.
 
 **Suggested price:** $7–9 (validate against 5–10 comparable Etsy listings manually before finalizing — Etsy blocks automated price scraping; treat this as a starting hypothesis, not the answer)

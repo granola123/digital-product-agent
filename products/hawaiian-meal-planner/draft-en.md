@@ -1,6 +1,6 @@
 # Taste of Hawaii — 7-Day Meal Plan & Recipe Card Bundle
 
-One of the cuisine packs in the International Food Recipe Collection launch bundle (Bundle 32). Digital download bundle (PDF + Notion). English content for the Etsy/global market.
+One of the cuisine packs in the International Food Recipe Collection launch bundle (Bundle 32). Digital download bundle (PDF). English content for the Etsy/global market.
 
 ## Weekly Dinner Plan
 
@@ -233,16 +233,16 @@ Silky, snow-white coconut milk pudding, set just firm enough to hold a clean squ
 ## Design Spec
 
 - **Palette:** A genuine tropical Hawaiian palette, retinted from scratch for this bundle — hibiscus coral-pink primary (`#E15B6E`), tropical sunset gold secondary (`#F0A83E`, alternates with the coral on card rims), and ocean turquoise accent (`#2C9C93`, used sparingly, e.g. "easy" tags) — against warm parchment-cream card paper. Modern/minimal execution — no clichéd stock "tiki" clipart.
-- **Format:** PDF (print-ready + GoodNotes/iPad-annotatable with clickable tabs) and a parallel Notion template
+- **Format:** PDF (print-ready + GoodNotes/iPad-annotatable with clickable tabs)
 - **Layout:** card-grid recipe pages, iconized ingredient tags, consistent header/footer system across all pages
 
 ## Etsy Listing Copy
 
-**Title:** Hawaiian Recipe Meal Planner | Weekly Dinner Plan & Grocery List Printable | Digital Download PDF + Notion Template
+**Title:** Hawaiian Recipe Meal Planner | Weekly Dinner Plan & Grocery List Printable | Digital Download PDF
 
-**Tags:** hawaiian recipes, meal planner printable, weekly meal plan, grocery list printable, digital download, notion template, island recipes, dinner planner, recipe cards, printable planner
+**Tags:** hawaiian recipes, meal planner printable, weekly meal plan, grocery list printable, digital download, island recipes, dinner planner, recipe cards, printable planner
 
 **Description draft:**
-> Bring the islands home for dinner. This digital bundle serves up a 7-day dinner plan built around real Hawaiian plate-lunch favorites — sticky-glazed Huli Huli Chicken charred over the grill, ruby-red Ahi Poke Bowls tossed with macadamia and shoyu, fall-apart smoky Kalua Pork, and a fried-egg-topped Loco Moco with glossy brown gravy. Includes a categorized grocery list and 8 illustrated recipe cards, scaled from 1 to 4 servings. Delivered as a print-ready PDF (with clickable tabs for GoodNotes/iPad) and a Notion template. Instant digital download, no physical item shipped. Restaurant-quality island flavor, weeknight-doable at home.
+> Bring the islands home for dinner. This digital bundle serves up a 7-day dinner plan built around real Hawaiian plate-lunch favorites — sticky-glazed Huli Huli Chicken charred over the grill, ruby-red Ahi Poke Bowls tossed with macadamia and shoyu, fall-apart smoky Kalua Pork, and a fried-egg-topped Loco Moco with glossy brown gravy. Includes a categorized grocery list and 8 illustrated recipe cards, scaled from 1 to 4 servings. Delivered as a print-ready PDF (with clickable tabs for GoodNotes/iPad). Instant digital download, no physical item shipped. Restaurant-quality island flavor, weeknight-doable at home.
 
 **Suggested price:** $7–9 (validate against 5–10 comparable Etsy listings manually before finalizing — this is a starting hypothesis, not a final decision; Etsy blocks automated price scraping so use the price-research worksheet to confirm)

@@ -1,6 +1,6 @@
 # Taste of the Philippines — 7-Day Meal Plan & Recipe Card Bundle
 
-Bundle 09 of the "Taste of the World" cuisine series. Digital download bundle (PDF + Notion). English content for the Etsy/global market.
+Bundle 09 of the "Taste of the World" cuisine series. Digital download bundle (PDF). English content for the Etsy/global market.
 
 ## Weekly Dinner Plan
 
@@ -236,16 +236,16 @@ All ingredient tables below are scaled for 1 / 2 / 3 / 4 servings.
 ## Design Spec
 
 - **Palette:** warm adobo brown-red, mango-gold, calamansi/banana-leaf green, and deep espresso-brown ink on a warm parchment ground — drawn from the Philippines' everyday cooking colors (soy-and-vinegar browns, ripe mango and calamansi, banana leaf) rather than beach/tropical-island clip art. Deliberately no palm trees, tiki motifs, or "island paradise" stock imagery.
-- **Format:** PDF (print-ready + GoodNotes/iPad-annotatable with clickable tabs) and a parallel Notion template
+- **Format:** PDF (print-ready + GoodNotes/iPad-annotatable with clickable tabs)
 - **Layout:** card-grid recipe pages, iconized ingredient tags, consistent header/footer system across all pages — same layout system as the rest of the series so all products read as a matched collection.
 
 ## Etsy Listing Copy
 
-**Title:** Filipino Recipe Meal Planner | Weekly Dinner Plan & Grocery List Printable | Digital Download PDF + Notion Template
+**Title:** Filipino Recipe Meal Planner | Weekly Dinner Plan & Grocery List Printable | Digital Download PDF
 
-**Tags:** filipino recipes, meal planner printable, weekly meal plan, grocery list printable, digital download, notion template, asian recipes, dinner planner, recipe cards, printable planner
+**Tags:** filipino recipes, meal planner printable, weekly meal plan, grocery list printable, digital download, asian recipes, dinner planner, recipe cards, printable planner
 
 **Description draft:**
-> Bring the flavors of the Philippines to your weekly dinner routine. This digital bundle includes a 7-day dinner plan, a categorized grocery list, and 8 recipe cards for beloved Filipino dishes — from Chicken Adobo to Leche Flan. Delivered as a print-ready PDF (with clickable tabs for GoodNotes/iPad) and a Notion template. Instant digital download, no physical item shipped.
+> Bring the flavors of the Philippines to your weekly dinner routine. This digital bundle includes a 7-day dinner plan, a categorized grocery list, and 8 recipe cards for beloved Filipino dishes — from Chicken Adobo to Leche Flan. Delivered as a print-ready PDF (with clickable tabs for GoodNotes/iPad). Instant digital download, no physical item shipped.
 
 **Suggested price:** $7–9 (validate against 5–10 comparable Etsy listings manually before finalizing — Etsy blocks automated price scraping)

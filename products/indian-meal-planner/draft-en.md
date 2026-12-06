@@ -1,6 +1,6 @@
 # Taste of India — 7-Day Meal Plan & Recipe Card Bundle
 
-One of 7 cuisine packs in the International Food Recipe Collection launch bundle. Digital download bundle (PDF + Notion). English content for the Etsy/global market.
+One of 7 cuisine packs in the International Food Recipe Collection launch bundle. Digital download bundle (PDF). English content for the Etsy/global market.
 
 ## Weekly Dinner Plan
 
@@ -273,16 +273,16 @@ All ingredient tables below are scaled for 1 / 2 / 3 / 4 servings.
 - **Palette:** deep indigo/ajrakh blue + warm turmeric-gold + terracotta/rust accents on a chalky off-white background, with a single muted brass accent line — modern block-print color-blocking rather than clichéd paisley/elephant clipart or gold filigree
 - **Typography:** clean serif for headers paired with a warm, humanist sans body font, echoing an editorial cookbook rather than a "world cuisine" tourist-brochure look
 - **Motifs:** abstracted geometric line dividers inspired by block-print (Ajrakh/Bagru) repeat patterns, used sparingly as thin rules or corner marks — no literal icons of elephants, peacocks, or the Taj Mahal
-- **Format:** PDF (print-ready + GoodNotes/iPad-annotatable with clickable tabs) and a parallel Notion template
+- **Format:** PDF (print-ready + GoodNotes/iPad-annotatable with clickable tabs)
 - **Layout:** card-grid recipe pages, iconized ingredient tags, consistent header/footer system across all pages
 
 ## Etsy Listing Copy
 
-**Title:** Indian Recipe Meal Planner | Weekly Dinner Plan & Grocery List Printable | Digital Download PDF + Notion Template
+**Title:** Indian Recipe Meal Planner | Weekly Dinner Plan & Grocery List Printable | Digital Download PDF
 
-**Tags:** indian recipes, meal planner printable, weekly meal plan, grocery list printable, digital download, notion template, indian food, dinner planner, recipe cards, printable planner, butter chicken recipe, biryani recipe
+**Tags:** indian recipes, meal planner printable, weekly meal plan, grocery list printable, digital download, indian food, dinner planner, recipe cards, printable planner, butter chicken recipe, biryani recipe
 
 **Description draft:**
-> Bring the flavors of India to your weekly dinner routine. This digital bundle includes a 7-day dinner plan, a categorized grocery list, and 8 recipe cards for beloved Indian dishes — from Butter Chicken to Hyderabadi Biryani. Delivered as a print-ready PDF (with clickable tabs for GoodNotes/iPad) and a Notion template. Instant digital download, no physical item shipped.
+> Bring the flavors of India to your weekly dinner routine. This digital bundle includes a 7-day dinner plan, a categorized grocery list, and 8 recipe cards for beloved Indian dishes — from Butter Chicken to Hyderabadi Biryani. Delivered as a print-ready PDF (with clickable tabs for GoodNotes/iPad). Instant digital download, no physical item shipped.
 
 **Suggested price:** $7–9 (validate against 5–10 comparable Etsy listings manually before finalizing — Etsy blocks automated price scraping)

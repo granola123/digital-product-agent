@@ -1,6 +1,6 @@
 # Taste of Argentina — 7-Day Meal Plan & Recipe Card Bundle
 
-One of a growing set of cuisine packs in the International Food Recipe Collection launch bundle. Digital download bundle (PDF + Notion). English content for the Etsy/global market.
+One of a growing set of cuisine packs in the International Food Recipe Collection launch bundle. Digital download bundle (PDF). English content for the Etsy/global market.
 
 **A note on ingredients:** Argentine home cooking runs on beef, and most of this week's shopping list lives in a regular supermarket. A few items are worth flagging honestly: **dulce de leche** (the caramel-like milk spread for the alfajores) and pre-made **empanada dough discs** ("tapas para empanadas," usually sold frozen) are easiest to find at a Latin American grocery store, though dulce de leche is now common in the international aisle of many regular supermarkets too. **Canned/jarred white hominy** (sometimes labeled "mote" or "pozole blanco") stands in for the dried white corn traditional Locro uses, since dried corn needs an overnight soak that doesn't fit a weeknight — swap it in if you can only find dried.
 
@@ -275,16 +275,16 @@ All ingredient tables below are scaled for 1 / 2 / 3 / 4 servings.
 ## Design Spec
 
 - **Palette:** char-grilled charcoal black and deep navy-charcoal as the dark stage, a warm cream/parchment for cards and body text, parrilla-ember orange-red as the primary accent (the asado grill, seared crust, chorizo), celeste — Argentina's flag blue — as the secondary/gold-role accent alternating with ember orange on card rims, and a chimichurri herb-green used sparingly for "easy" tags. The celeste-and-ember combination is the differentiator versus the rest of the series — no other pack in the collection pairs a cool sky blue against a warm char/ember base.
-- **Format:** PDF (print-ready + GoodNotes/iPad-annotatable with clickable tabs) and a parallel Notion template.
+- **Format:** PDF (print-ready + GoodNotes/iPad-annotatable with clickable tabs).
 - **Layout:** card-grid recipe pages, iconized ingredient tags, consistent header/footer system across all pages — same layout system as the rest of the series so all packs read as a matched collection.
 
 ## Etsy Listing Copy
 
-**Title:** Argentinian Recipe Meal Planner | Weekly Dinner Plan &amp; Grocery List Printable | Digital Download PDF + Notion Template
+**Title:** Argentinian Recipe Meal Planner | Weekly Dinner Plan &amp; Grocery List Printable | Digital Download PDF
 
-**Tags:** argentinian recipes, meal planner printable, weekly meal plan, grocery list printable, digital download, notion template, south american recipes, dinner planner, recipe cards, printable planner
+**Tags:** argentinian recipes, meal planner printable, weekly meal plan, grocery list printable, digital download, south american recipes, dinner planner, recipe cards, printable planner
 
 **Description draft:**
-> Bring the bold, beefy flavors of Argentina to your weekly dinner routine. This digital bundle includes a 7-day dinner plan, a categorized grocery list, and 8 recipe cards for classic Argentine dishes — from steakhouse-style Bife de Chorizo with Chimichurri and cheesy Milanesa a la Napolitana to hand-folded Empanadas, hearty Locro, homemade Sorrentinos, and a bonus batch of dulce de leche Alfajores. Delivered as a print-ready PDF (with clickable tabs for GoodNotes/iPad) and a Notion template. Instant digital download, no physical item shipped. Note: dulce de leche and empanada dough discs are easiest to find at a Latin American grocery store or in the international aisle of a larger supermarket.
+> Bring the bold, beefy flavors of Argentina to your weekly dinner routine. This digital bundle includes a 7-day dinner plan, a categorized grocery list, and 8 recipe cards for classic Argentine dishes — from steakhouse-style Bife de Chorizo with Chimichurri and cheesy Milanesa a la Napolitana to hand-folded Empanadas, hearty Locro, homemade Sorrentinos, and a bonus batch of dulce de leche Alfajores. Delivered as a print-ready PDF (with clickable tabs for GoodNotes/iPad). Instant digital download, no physical item shipped. Note: dulce de leche and empanada dough discs are easiest to find at a Latin American grocery store or in the international aisle of a larger supermarket.
 
 **Suggested price:** $7–9 (validate against 5–10 comparable Etsy listings manually before finalizing — Etsy blocks automated price scraping)

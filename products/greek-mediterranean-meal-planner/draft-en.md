@@ -1,6 +1,6 @@
 # Taste of Greece & the Mediterranean — 7-Day Meal Plan & Recipe Card Bundle
 
-One of 7 cuisine packs in the International Food Recipe Collection launch bundle. Digital download bundle (PDF + Notion). English content for the Etsy/global market.
+One of 7 cuisine packs in the International Food Recipe Collection launch bundle. Digital download bundle (PDF). English content for the Etsy/global market.
 
 ## Weekly Dinner Plan
 
@@ -281,16 +281,16 @@ All ingredient tables below are scaled for 1 / 2 / 3 / 4 servings.
 
 - **Palette:** matte olive green + warm terracotta clay + creamy parchment/off-white, with a deep muted Aegean navy used sparingly as a small accent only (not the dominant motif) — reads as a modern wellness/cookbook brand rather than a whitewashed-Santorini tourist postcard
 - **Imagery:** botanical line-art (olive branches, lemon halves, sprigs of oregano) instead of blue-dome clipart or stock beach photos; ties directly into the "healthy Mediterranean diet" lifestyle positioning rather than a vacation-brochure feel
-- **Format:** PDF (print-ready + GoodNotes/iPad-annotatable with clickable tabs) and a parallel Notion template
+- **Format:** PDF (print-ready + GoodNotes/iPad-annotatable with clickable tabs)
 - **Layout:** card-grid recipe pages, iconized ingredient tags, consistent header/footer system across all pages, matching the Thai pilot's structure for cross-product visual consistency
 
 ## Etsy Listing Copy
 
-**Title:** Greek & Mediterranean Recipe Meal Planner | Weekly Dinner Plan & Grocery List Printable | Mediterranean Diet Digital Download PDF + Notion Template
+**Title:** Greek & Mediterranean Recipe Meal Planner | Weekly Dinner Plan & Grocery List Printable | Mediterranean Diet Digital Download PDF
 
-**Tags:** greek recipes, mediterranean diet, meal planner printable, weekly meal plan, grocery list printable, digital download, notion template, mediterranean recipes, healthy meal plan, dinner planner, recipe cards, printable planner
+**Tags:** greek recipes, mediterranean diet, meal planner printable, weekly meal plan, grocery list printable, digital download, mediterranean recipes, healthy meal plan, dinner planner, recipe cards, printable planner
 
 **Description draft:**
-> Bring the flavors of Greece and the Mediterranean to your weekly dinner routine. This digital bundle includes a 7-day dinner plan, a categorized grocery list, and 8 recipe cards for classic Greek dishes — from Chicken Souvlaki to Moussaka and homemade Baklava. Inspired by the healthy Mediterranean diet, every recipe uses everyday grocery-store ingredients — no specialty imports needed. Delivered as a print-ready PDF (with clickable tabs for GoodNotes/iPad) and a Notion template. Instant digital download, no physical item shipped.
+> Bring the flavors of Greece and the Mediterranean to your weekly dinner routine. This digital bundle includes a 7-day dinner plan, a categorized grocery list, and 8 recipe cards for classic Greek dishes — from Chicken Souvlaki to Moussaka and homemade Baklava. Inspired by the healthy Mediterranean diet, every recipe uses everyday grocery-store ingredients — no specialty imports needed. Delivered as a print-ready PDF (with clickable tabs for GoodNotes/iPad). Instant digital download, no physical item shipped.
 
 **Suggested price:** $7–9 (validate against 5–10 comparable Etsy listings manually before finalizing — Etsy blocks automated price scraping)

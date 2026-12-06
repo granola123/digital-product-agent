@@ -1,6 +1,6 @@
 # Taste of Germany — 7-Day Meal Plan & Recipe Card Bundle
 
-Bundle 23 of the "Taste of ___" world-cuisine meal-planner series. Digital download bundle (PDF + Notion). English content for the Etsy/global market.
+Bundle 23 of the "Taste of ___" world-cuisine meal-planner series. Digital download bundle (PDF). English content for the Etsy/global market.
 
 ## Weekly Dinner Plan
 
@@ -240,16 +240,16 @@ All ingredient tables below are scaled for 1 / 2 / 3 / 4 servings.
 ## Design Spec
 
 - **Palette:** Bavarian beer-hall warmth — deep pretzel-brown/mustard-gold as the primary accent (`#B8791F`, with a deeper `#8A5A15` for hover/emphasis states), a forest-green secondary that alternates with the primary on card rims and "medium" tags (`#3F6B44`, deeper `#274430`), and a warm rust-red used sparingly for "easy" tags and small highlights (`#A13A20`, deeper `#7A2B18`). Avoid clichéd stock "Oktoberfest" clipart (steins, lederhosen cartoons) in favor of a modern/minimal execution — let the photography and typography carry the German theme.
-- **Format:** PDF (print-ready + GoodNotes/iPad-annotatable with clickable tabs) and a parallel Notion template
+- **Format:** PDF (print-ready + GoodNotes/iPad-annotatable with clickable tabs)
 - **Layout:** card-grid recipe pages, iconized ingredient tags, consistent header/footer system across all pages, matching the rest of the "Taste of ___" series
 
 ## Etsy Listing Copy
 
-**Title:** German Recipe Meal Planner | Weekly Dinner Plan & Grocery List Printable | Digital Download PDF + Notion Template
+**Title:** German Recipe Meal Planner | Weekly Dinner Plan & Grocery List Printable | Digital Download PDF
 
-**Tags:** german recipes, meal planner printable, weekly meal plan, grocery list printable, digital download, notion template, european recipes, dinner planner, recipe cards, printable planner
+**Tags:** german recipes, meal planner printable, weekly meal plan, grocery list printable, digital download, european recipes, dinner planner, recipe cards, printable planner
 
 **Description draft:**
-> Bring the flavors of Germany to your weekly dinner routine. This digital bundle includes a 7-day dinner plan, a categorized grocery list, and 8 recipe cards for classic German dishes — from Schnitzel to Rindergulasch. Delivered as a print-ready PDF (with clickable tabs for GoodNotes/iPad) and a Notion template. Instant digital download, no physical item shipped.
+> Bring the flavors of Germany to your weekly dinner routine. This digital bundle includes a 7-day dinner plan, a categorized grocery list, and 8 recipe cards for classic German dishes — from Schnitzel to Rindergulasch. Delivered as a print-ready PDF (with clickable tabs for GoodNotes/iPad). Instant digital download, no physical item shipped.
 
 **Suggested price:** $7–9 (hypothesis only — validate against 5–10 comparable Etsy listings manually before finalizing; Etsy blocks automated price scraping, see `etsy-price-research.html`)

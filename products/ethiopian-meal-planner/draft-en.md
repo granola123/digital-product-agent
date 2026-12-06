@@ -1,6 +1,6 @@
 # Taste of Ethiopia — 7-Day Meal Plan & Recipe Card Bundle
 
-One of a growing set of cuisine packs in the International Food Recipe Collection launch bundle. Digital download bundle (PDF + Notion). English content for the Etsy/global market.
+One of a growing set of cuisine packs in the International Food Recipe Collection launch bundle. Digital download bundle (PDF). English content for the Etsy/global market.
 
 **A note on ingredients:** Ethiopian cooking leans on a few ingredients that most regular supermarkets don't stock — **berbere** (the fiery red spice blend that flavors nearly every wat/stew here), **niter kibbeh** (Ethiopian spiced clarified butter), and **teff flour** (for injera). All three are usually easy to find at an African/international grocery store or online, and berbere + niter kibbeh can be made at home from common pantry spices (both linked in the grocery list below) if you'd rather not special-order. We're flagging this honestly rather than pretending every ingredient here lives on a regular supermarket shelf — it doesn't, and pretending otherwise sets buyers up to be annoyed mid-shop.
 
@@ -216,16 +216,16 @@ All ingredient tables below are scaled for 1 / 2 / 3 / 4 servings.
 ## Design Spec
 
 - **Palette:** deep berbere-chili red, warm turmeric/mustard gold, and a rich deep-coffee brown on a warm ivory/cream ground — drawn from spice-market berbere powder, injera's golden crumb, and Ethiopia's roots as the birthplace of coffee, rather than literal coffee-ceremony or basket clip art. Deliberately distinct from the Turkish pack's copper-and-olive combination and the Moroccan pack's saffron-and-zellige-olive combination already in this series — the coffee-brown third accent instead of a green is the differentiator here.
-- **Format:** PDF (print-ready + GoodNotes/iPad-annotatable with clickable tabs) and a parallel Notion template
+- **Format:** PDF (print-ready + GoodNotes/iPad-annotatable with clickable tabs)
 - **Layout:** card-grid recipe pages, iconized ingredient tags, consistent header/footer system across all pages — same layout system as the rest of the series so all packs read as a matched collection.
 
 ## Etsy Listing Copy
 
-**Title:** Ethiopian Recipe Meal Planner | Weekly Dinner Plan & Grocery List Printable | Digital Download PDF + Notion Template
+**Title:** Ethiopian Recipe Meal Planner | Weekly Dinner Plan & Grocery List Printable | Digital Download PDF
 
-**Tags:** ethiopian recipes, meal planner printable, weekly meal plan, grocery list printable, digital download, notion template, african recipes, dinner planner, recipe cards, printable planner
+**Tags:** ethiopian recipes, meal planner printable, weekly meal plan, grocery list printable, digital download, african recipes, dinner planner, recipe cards, printable planner
 
 **Description draft:**
-> Bring the bold, communal flavors of Ethiopia to your weekly dinner routine. This digital bundle includes a 7-day dinner plan, a categorized grocery list, and 8 recipe cards for classic Ethiopian dishes — from rich Doro Wat and Key Wat to Misir Wat, Tibs, and a weeknight-shortcut Injera. Delivered as a print-ready PDF (with clickable tabs for GoodNotes/iPad) and a Notion template. Instant digital download, no physical item shipped. Note: a few ingredients (berbere spice blend, teff flour) are easiest to find at an African/international grocery store or online.
+> Bring the bold, communal flavors of Ethiopia to your weekly dinner routine. This digital bundle includes a 7-day dinner plan, a categorized grocery list, and 8 recipe cards for classic Ethiopian dishes — from rich Doro Wat and Key Wat to Misir Wat, Tibs, and a weeknight-shortcut Injera. Delivered as a print-ready PDF (with clickable tabs for GoodNotes/iPad). Instant digital download, no physical item shipped. Note: a few ingredients (berbere spice blend, teff flour) are easiest to find at an African/international grocery store or online.
 
 **Suggested price:** $7–9 (validate against 5–10 comparable Etsy listings manually before finalizing — Etsy blocks automated price scraping)

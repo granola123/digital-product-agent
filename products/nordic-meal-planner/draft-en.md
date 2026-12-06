@@ -1,6 +1,6 @@
 # Taste of Scandinavia — 7-Day Meal Plan & Recipe Card Bundle
 
-One of the cuisine packs in the International Food Recipe Collection launch bundle (Bundle 34). Digital download bundle (PDF + Notion). English content for the Etsy/global market. Covers home cooking from Sweden, Norway, Denmark, and Finland.
+One of the cuisine packs in the International Food Recipe Collection launch bundle (Bundle 34). Digital download bundle (PDF). English content for the Etsy/global market. Covers home cooking from Sweden, Norway, Denmark, and Finland.
 
 ## Weekly Dinner Plan
 
@@ -254,16 +254,16 @@ Soft, cardamom-scented knots of enriched dough, twisted around a buttery cinnamo
 ## Design Spec
 
 - **Palette:** A cool, minimalist Scandinavian palette, retinted from scratch for this bundle — muted Nordic blue primary (`#3A6EA5`), warm birch/oat gold secondary (`#C9A227`, alternates with the blue on card rims), and a deep forest-green accent (`#3F6B52`, used sparingly, e.g. "easy" tags) — against the series' warm parchment-cream card paper. Modern/minimal execution — clean lines, no clichéd stock "Viking" clipart.
-- **Format:** PDF (print-ready + GoodNotes/iPad-annotatable with clickable tabs) and a parallel Notion template
+- **Format:** PDF (print-ready + GoodNotes/iPad-annotatable with clickable tabs)
 - **Layout:** card-grid recipe pages, iconized ingredient tags, consistent header/footer system across all pages
 
 ## Etsy Listing Copy
 
-**Title:** Scandinavian Recipe Meal Planner | Weekly Dinner Plan & Grocery List Printable | Digital Download PDF + Notion Template
+**Title:** Scandinavian Recipe Meal Planner | Weekly Dinner Plan & Grocery List Printable | Digital Download PDF
 
-**Tags:** scandinavian recipes, nordic recipes, meal planner printable, weekly meal plan, grocery list printable, digital download, notion template, swedish recipes, dinner planner, recipe cards
+**Tags:** scandinavian recipes, nordic recipes, meal planner printable, weekly meal plan, grocery list printable, digital download, swedish recipes, dinner planner, recipe cards
 
 **Description draft:**
-> Bring Scandinavia home for dinner. This digital bundle serves up a 7-day dinner plan built around real Swedish, Norwegian, Danish, and Finnish home cooking — comforting Swedish Meatballs in cream gravy, flaky Baked Norwegian Salmon with dill sauce, a slow-braised Finnish Karelian Stew, and Danish Frikadeller with all the classic sides. Includes a categorized grocery list and 8 illustrated recipe cards, scaled from 1 to 4 servings — plus a bonus recipe for cardamom Swedish Cinnamon Buns. Delivered as a print-ready PDF (with clickable tabs for GoodNotes/iPad) and a Notion template. Instant digital download, no physical item shipped. Cozy Nordic comfort food, weeknight-doable at home.
+> Bring Scandinavia home for dinner. This digital bundle serves up a 7-day dinner plan built around real Swedish, Norwegian, Danish, and Finnish home cooking — comforting Swedish Meatballs in cream gravy, flaky Baked Norwegian Salmon with dill sauce, a slow-braised Finnish Karelian Stew, and Danish Frikadeller with all the classic sides. Includes a categorized grocery list and 8 illustrated recipe cards, scaled from 1 to 4 servings — plus a bonus recipe for cardamom Swedish Cinnamon Buns. Delivered as a print-ready PDF (with clickable tabs for GoodNotes/iPad). Instant digital download, no physical item shipped. Cozy Nordic comfort food, weeknight-doable at home.
 
 **Suggested price:** $7–9 (validate against 5–10 comparable Etsy listings manually before finalizing — this is a starting hypothesis, not a final decision; Etsy blocks automated price scraping so use the price-research worksheet to confirm)

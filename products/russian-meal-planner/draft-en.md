@@ -1,6 +1,6 @@
 # Taste of Russia — 7-Day Meal Plan & Recipe Card Bundle
 
-One of the cuisine packs in the International Food Recipe Collection launch bundle (Bundle 33). Digital download bundle (PDF + Notion). English content for the Etsy/global market.
+One of the cuisine packs in the International Food Recipe Collection launch bundle (Bundle 33). Digital download bundle (PDF). English content for the Etsy/global market.
 
 ## Weekly Dinner Plan
 
@@ -269,16 +269,16 @@ Golden, pan-fried farmer's-cheese pancakes, crisp at the edges and soft and warm
 ## Design Spec
 
 - **Palette:** A genuine folk-art Russian palette, retinted from scratch for this bundle — lacquered khokhloma crimson primary (`#A8241F`), mustard-gold secondary (`#C99A3E`, alternates with the crimson on card rims), and a deep forest-green accent (`#3F6B4A`, used sparingly, e.g. "easy" tags) — against the series' signature dark-stage/light-card contrast. Modern/minimal execution — no clichéd stock "matryoshka" clipart.
-- **Format:** PDF (print-ready + GoodNotes/iPad-annotatable with clickable tabs) and a parallel Notion template
+- **Format:** PDF (print-ready + GoodNotes/iPad-annotatable with clickable tabs)
 - **Layout:** card-grid recipe pages, iconized ingredient tags, consistent header/footer system across all pages
 
 ## Etsy Listing Copy
 
-**Title:** Russian Recipe Meal Planner | Weekly Dinner Plan & Grocery List Printable | Digital Download PDF + Notion Template
+**Title:** Russian Recipe Meal Planner | Weekly Dinner Plan & Grocery List Printable | Digital Download PDF
 
-**Tags:** russian recipes, meal planner printable, weekly meal plan, grocery list printable, digital download, notion template, eastern european recipes, dinner planner, recipe cards, printable planner
+**Tags:** russian recipes, meal planner printable, weekly meal plan, grocery list printable, digital download, eastern european recipes, dinner planner, recipe cards, printable planner
 
 **Description draft:**
-> Bring home the flavors of Russia with a 7-day dinner plan built around real home-cooking classics — silky Beef Stroganoff, deep ruby-red Borscht with beef, hand-pinched Pelmeni dumplings, and cumin-scented Plov simmered in one pot. Includes a categorized grocery list and 8 illustrated recipe cards, scaled from 1 to 4 servings. Delivered as a print-ready PDF (with clickable tabs for GoodNotes/iPad) and a Notion template. Instant digital download, no physical item shipped. Real Eastern European comfort food, weeknight-doable at home.
+> Bring home the flavors of Russia with a 7-day dinner plan built around real home-cooking classics — silky Beef Stroganoff, deep ruby-red Borscht with beef, hand-pinched Pelmeni dumplings, and cumin-scented Plov simmered in one pot. Includes a categorized grocery list and 8 illustrated recipe cards, scaled from 1 to 4 servings. Delivered as a print-ready PDF (with clickable tabs for GoodNotes/iPad). Instant digital download, no physical item shipped. Real Eastern European comfort food, weeknight-doable at home.
 
 **Suggested price:** $7–9 (validate against 5–10 comparable Etsy listings manually before finalizing — this is a starting hypothesis, not a final decision; Etsy blocks automated price scraping so use the price-research worksheet to confirm)

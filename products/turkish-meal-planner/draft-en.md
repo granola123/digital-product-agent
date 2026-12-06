@@ -1,6 +1,6 @@
 # Taste of Turkey — 7-Day Meal Plan & Recipe Card Bundle
 
-One of a growing set of cuisine packs in the International Food Recipe Collection launch bundle. Digital download bundle (PDF + Notion). English content for the Etsy/global market.
+One of a growing set of cuisine packs in the International Food Recipe Collection launch bundle. Digital download bundle (PDF). English content for the Etsy/global market.
 
 ## Weekly Dinner Plan
 
@@ -290,16 +290,16 @@ All ingredient tables below are scaled for 1 / 2 / 3 / 4 servings.
 ## Design Spec
 
 - **Palette:** deep pepper-paste red (biber salçası), warm copper/brass (Turkish coffee pots and lokum trays), muted olive green (Aegean olive groves), on a warm parchment-cream ground — drawn from Anatolian bazaar textures and Ottoman tilework rather than literal evil-eye/tulip clip art. Deliberately distinct from the Greek pack's blue-steel-and-terracotta combination already in this series, even though the two cuisines share ingredients like olive oil and yogurt.
-- **Format:** PDF (print-ready + GoodNotes/iPad-annotatable with clickable tabs) and a parallel Notion template
+- **Format:** PDF (print-ready + GoodNotes/iPad-annotatable with clickable tabs)
 - **Layout:** card-grid recipe pages, iconized ingredient tags, consistent header/footer system across all pages — same layout system as the rest of the series so all packs read as a matched collection.
 
 ## Etsy Listing Copy
 
-**Title:** Turkish Recipe Meal Planner | Weekly Dinner Plan & Grocery List Printable | Digital Download PDF + Notion Template
+**Title:** Turkish Recipe Meal Planner | Weekly Dinner Plan & Grocery List Printable | Digital Download PDF
 
-**Tags:** turkish recipes, meal planner printable, weekly meal plan, grocery list printable, digital download, notion template, mediterranean recipes, dinner planner, recipe cards, printable planner
+**Tags:** turkish recipes, meal planner printable, weekly meal plan, grocery list printable, digital download, mediterranean recipes, dinner planner, recipe cards, printable planner
 
 **Description draft:**
-> Bring the flavors of Turkey to your weekly dinner routine. This digital bundle includes a 7-day dinner plan, a categorized grocery list, and 8 recipe cards for classic Turkish dishes — from Tavuk Şiş and Karnıyarık to Lahmacun and Turkish Pide. Delivered as a print-ready PDF (with clickable tabs for GoodNotes/iPad) and a Notion template. Instant digital download, no physical item shipped.
+> Bring the flavors of Turkey to your weekly dinner routine. This digital bundle includes a 7-day dinner plan, a categorized grocery list, and 8 recipe cards for classic Turkish dishes — from Tavuk Şiş and Karnıyarık to Lahmacun and Turkish Pide. Delivered as a print-ready PDF (with clickable tabs for GoodNotes/iPad). Instant digital download, no physical item shipped.
 
 **Suggested price:** $7–9 (validate against 5–10 comparable Etsy listings manually before finalizing — Etsy blocks automated price scraping)

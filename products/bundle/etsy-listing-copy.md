@@ -4,8 +4,8 @@ Single bundle listing covering all 40 "Taste of ___" cuisines. Delivered as 5
 zip files (`products/bundle/zips/taste-of-the-world-part-{1..5}-of-5.zip`,
 ~71.5MB total, 8 countries/~14.3MB per zip — fits Etsy's digital-download
 caps of 5 files / 20MB each / 100MB total). PDF only — no Notion template
-exists as a real deliverable yet, even though the per-country listing drafts
-mention one; don't promise it here until it's actually built.
+exists as a real deliverable, so the promise has been scrubbed from this
+copy and from all 40 per-country drafts (2026-12-06).
 
 ## Title
 
@@ -32,9 +32,26 @@ Not settled yet — log actual bundle comparables in `products/bundle-etsy-price
 - Each cuisine's own solo listing targets **$7–9**. Summed straight, 40 packs = $280–360 — nobody prices a bundle at the raw sum, but it's the ceiling reference.
 - You mentioned the comparable products you'd already looked at were pricing around **$1–1.5**. If those are true apples-to-apples comparables (same format, same multi-cuisine scope, similar production quality), that's a much lower ceiling than the per-cuisine target implies, and would suggest this bundle prices closer to **$10–20** than $50+, even accounting for a bundle discount off the $280–360 sum. Worth double-checking whether those $1–1.5 listings are actually bundles or single-recipe-pack impulse buys — those are a different market tier than a 320-recipe, illustrated bundle, and log them into the worksheet either way with a note on which category they are.
 
-Until you've logged 5–10 real comparables, treat **$15–25** as a working hypothesis, not a final number.
+**2026-12-06 decision:** real Etsy comparables for this exact format (7-day
+meal plan + grocery list PDF, single cuisine) are selling at **$3.54–$8.50**
+(see e.g. etsy.com/listing/4532578314 and etsy.com/listing/4329170761 for
+Mediterranean examples). Locking **launch test prices** at **$8 per single
+cuisine** and **$24 for the 40-country bundle** — priced as a bundle
+discount off the $280–360 raw-sum ceiling, not off the $1–1.5 impulse-buy
+comparables (those are a different, lower-production-value tier). Revisit
+after the first batch of real sales data; this is a starting point, not a
+permanent price.
 
 ## Before you publish — open items
 
-1. **Licensing note found on every country's last page**: photos are Wikimedia Commons CC BY / CC BY-SA, with an internal note saying "swap for original photography before final resale to avoid attribution requirements." Selling as-is with attribution intact is legally fine for CC BY/BY-SA, but CC BY-SA's share-alike terms are the kind of thing worth a deliberate decision (keep attribution page + BY-SA terms, or replace photos) rather than shipping without having actually decided. Not automated — flagging so you decide before the listing goes live.
-2. **Notion template**: every per-country listing draft (`products/<c>/draft-en.md`) advertises "PDF + Notion Template," but no Notion template file exists anywhere in the repo. Either build one before publishing, or scrub that promise from all 40 drafts and this bundle copy — advertising a deliverable you don't have is an easy way to trigger refund requests.
+1. **Licensing** (Wikimedia Commons CC BY / CC BY-SA photos): decision is to
+   keep attribution pages and ship as-is — legally fine for CC BY/BY-SA, no
+   ShareAlike trigger since photos aren't being edited/adapted, only the
+   PDF layout and recipe text around them is original. Each photo's
+   creator/license/source must still be correctly credited per-image
+   (verify this per cuisine before that cuisine goes live, not as one
+   blanket check).
+2. **Notion template** — resolved 2026-12-06: the "PDF + Notion Template"
+   promise never had a real deliverable behind it, so it's been scrubbed
+   from all 40 per-country drafts and this bundle copy. Listings now
+   promise PDF only, which matches what's actually delivered.

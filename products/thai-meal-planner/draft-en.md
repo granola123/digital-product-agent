@@ -1,6 +1,6 @@
 # Taste of Thailand — 7-Day Meal Plan & Recipe Card Bundle
 
-Pilot product / one of 7 cuisine packs in the International Food Recipe Collection launch bundle. Digital download bundle (PDF + Notion). English content for the Etsy/global market.
+Pilot product / one of 7 cuisine packs in the International Food Recipe Collection launch bundle. Digital download bundle (PDF). English content for the Etsy/global market.
 
 ## Weekly Dinner Plan
 
@@ -238,16 +238,16 @@ All ingredient tables below are scaled for 1 / 2 / 3 / 4 servings. Visual mockup
 ## Design Spec
 
 - **Palette:** deep red + gold accents, modern/minimal execution (avoid clichéd stock "ethnic" clipart)
-- **Format:** PDF (print-ready + GoodNotes/iPad-annotatable with clickable tabs) and a parallel Notion template
+- **Format:** PDF (print-ready + GoodNotes/iPad-annotatable with clickable tabs)
 - **Layout:** card-grid recipe pages, iconized ingredient tags, consistent header/footer system across all pages
 
 ## Etsy Listing Copy
 
-**Title:** Thai Recipe Meal Planner | Weekly Dinner Plan & Grocery List Printable | Digital Download PDF + Notion Template
+**Title:** Thai Recipe Meal Planner | Weekly Dinner Plan & Grocery List Printable | Digital Download PDF
 
-**Tags:** thai recipes, meal planner printable, weekly meal plan, grocery list printable, digital download, notion template, asian recipes, dinner planner, recipe cards, printable planner
+**Tags:** thai recipes, meal planner printable, weekly meal plan, grocery list printable, digital download, asian recipes, dinner planner, recipe cards, printable planner
 
 **Description draft:**
-> Bring the flavors of Thailand to your weekly dinner routine. This digital bundle includes a 7-day dinner plan, a categorized grocery list, and 8 recipe cards for classic Thai dishes — from Pad Thai to Massaman Curry. Delivered as a print-ready PDF (with clickable tabs for GoodNotes/iPad) and a Notion template. Instant digital download, no physical item shipped.
+> Bring the flavors of Thailand to your weekly dinner routine. This digital bundle includes a 7-day dinner plan, a categorized grocery list, and 8 recipe cards for classic Thai dishes — from Pad Thai to Massaman Curry. Delivered as a print-ready PDF (with clickable tabs for GoodNotes/iPad). Instant digital download, no physical item shipped.
 
 **Suggested price:** $7–9 (validate against 5–10 comparable Etsy listings manually before finalizing — Etsy blocks automated price scraping)

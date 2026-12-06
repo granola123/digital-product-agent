@@ -1,6 +1,6 @@
 # Taste of South Africa — 7-Day Meal Plan & Recipe Card Bundle
 
-One of the cuisine packs in the International Food Recipe Collection launch bundle (Bundle 37). Digital download bundle (PDF + Notion). English content for the Etsy/global market.
+One of the cuisine packs in the International Food Recipe Collection launch bundle (Bundle 37). Digital download bundle (PDF). English content for the Etsy/global market.
 
 ## Weekly Dinner Plan
 
@@ -273,16 +273,16 @@ A dark, spongy caramel pudding, sweetened with apricot jam and soaked through wi
 ## Design Spec
 
 - **Palette:** A genuine warm South African palette, retinted from scratch for this bundle — sun-baked ochre / burnt orange primary (`#C2661C`, used most, e.g. card rims and price tag), deep protea-red / wine secondary (`#8B2E3C`, alternates with the ochre on card rims), and a muted khaki-olive / veld-green accent (`#75824C`, used sparingly, e.g. "easy" tags) — against warm parchment-cream card paper. Modern/minimal execution — no clichéd stock "safari" clipart.
-- **Format:** PDF (print-ready + GoodNotes/iPad-annotatable with clickable tabs) and a parallel Notion template
+- **Format:** PDF (print-ready + GoodNotes/iPad-annotatable with clickable tabs)
 - **Layout:** card-grid recipe pages, iconized ingredient tags, consistent header/footer system across all pages
 
 ## Etsy Listing Copy
 
-**Title:** South African Recipe Meal Planner | Weekly Dinner Plan & Grocery List Printable | Digital Download PDF + Notion Template
+**Title:** South African Recipe Meal Planner | Weekly Dinner Plan & Grocery List Printable | Digital Download PDF
 
-**Tags:** south african recipes, meal planner printable, weekly meal plan, grocery list printable, digital download, notion template, african recipes, dinner planner, recipe cards, printable planner
+**Tags:** south african recipes, meal planner printable, weekly meal plan, grocery list printable, digital download, african recipes, dinner planner, recipe cards, printable planner
 
 **Description draft:**
-> Bring a week of real South African home cooking to your table. This digital bundle serves up a 7-day dinner plan built around beloved South African classics — golden-crusted Bobotie with yellow rice, coiled Boerewors sizzled over the coals with pap and tomato relish, slow-layered Chicken Potjie, and Durban's famous Bunny Chow, curry spooned into a hollowed loaf of bread. Includes a categorized grocery list and 8 illustrated recipe cards, scaled from 1 to 4 servings. Delivered as a print-ready PDF (with clickable tabs for GoodNotes/iPad) and a Notion template. Instant digital download, no physical item shipped. Real South African flavor, weeknight-doable at home.
+> Bring a week of real South African home cooking to your table. This digital bundle serves up a 7-day dinner plan built around beloved South African classics — golden-crusted Bobotie with yellow rice, coiled Boerewors sizzled over the coals with pap and tomato relish, slow-layered Chicken Potjie, and Durban's famous Bunny Chow, curry spooned into a hollowed loaf of bread. Includes a categorized grocery list and 8 illustrated recipe cards, scaled from 1 to 4 servings. Delivered as a print-ready PDF (with clickable tabs for GoodNotes/iPad). Instant digital download, no physical item shipped. Real South African flavor, weeknight-doable at home.
 
 **Suggested price:** $7–9 (validate against 5–10 comparable Etsy listings manually before finalizing — this is a starting hypothesis, not a final decision; Etsy blocks automated price scraping so use the price-research worksheet to confirm)

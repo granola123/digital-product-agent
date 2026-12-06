@@ -1,6 +1,6 @@
 # Taste of Vietnam — 7-Day Meal Plan & Recipe Card Bundle
 
-One of a growing set of cuisine packs in the International Food Recipe Collection launch bundle. Digital download bundle (PDF + Notion). English content for the Etsy/global market.
+One of a growing set of cuisine packs in the International Food Recipe Collection launch bundle. Digital download bundle (PDF). English content for the Etsy/global market.
 
 ## Weekly Dinner Plan
 
@@ -268,16 +268,16 @@ All ingredient tables below are scaled for 1 / 2 / 3 / 4 servings.
 ## Design Spec
 
 - **Palette:** lacquer red, warm turmeric-ginger gold, and fresh herb green on a rice-paper cream ground — drawn from Vietnamese lacquerware trays, market turmeric and ginger, and the fresh herbs that top nearly every dish. Deliberately no conical hats or generic "Asian" clip art.
-- **Format:** PDF (print-ready + GoodNotes/iPad-annotatable with clickable tabs) and a parallel Notion template
+- **Format:** PDF (print-ready + GoodNotes/iPad-annotatable with clickable tabs)
 - **Layout:** card-grid recipe pages, iconized ingredient tags, consistent header/footer system across all pages — same layout system as the rest of the series so all packs read as a matched collection
 
 ## Etsy Listing Copy
 
-**Title:** Vietnamese Recipe Meal Planner | Weekly Dinner Plan & Grocery List Printable | Digital Download PDF + Notion Template
+**Title:** Vietnamese Recipe Meal Planner | Weekly Dinner Plan & Grocery List Printable | Digital Download PDF
 
-**Tags:** vietnamese recipes, meal planner printable, weekly meal plan, grocery list printable, digital download, notion template, asian recipes, dinner planner, recipe cards, printable planner
+**Tags:** vietnamese recipes, meal planner printable, weekly meal plan, grocery list printable, digital download, asian recipes, dinner planner, recipe cards, printable planner
 
 **Description draft:**
-> Bring the flavors of Vietnam to your weekly dinner routine. This digital bundle includes a 7-day dinner plan, a categorized grocery list, and 8 recipe cards for classic Vietnamese dishes — from Chicken Pho to Shaking Beef to a fresh-and-fried Spring Roll combo. Delivered as a print-ready PDF (with clickable tabs for GoodNotes/iPad) and a Notion template. Instant digital download, no physical item shipped.
+> Bring the flavors of Vietnam to your weekly dinner routine. This digital bundle includes a 7-day dinner plan, a categorized grocery list, and 8 recipe cards for classic Vietnamese dishes — from Chicken Pho to Shaking Beef to a fresh-and-fried Spring Roll combo. Delivered as a print-ready PDF (with clickable tabs for GoodNotes/iPad). Instant digital download, no physical item shipped.
 
 **Suggested price:** $7–9 (validate against 5–10 comparable Etsy listings manually before finalizing — Etsy blocks automated price scraping)

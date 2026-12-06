@@ -1,6 +1,6 @@
 # Taste of Japan — 7-Day Meal Plan & Recipe Card Bundle
 
-One of 7 cuisine packs in the International Food Recipe Collection launch bundle. Digital download bundle (PDF + Notion). English content for the Etsy/global market.
+One of 7 cuisine packs in the International Food Recipe Collection launch bundle. Digital download bundle (PDF). English content for the Etsy/global market.
 
 ## Weekly Dinner Plan
 
@@ -245,16 +245,16 @@ All ingredient tables below are scaled for 1 / 2 / 3 / 4 servings.
 ## Design Spec
 
 - **Palette:** wabi-sabi minimalism instead of cherry-blossom/torii clichés — sumi-ink charcoal black, warm washi cream/off-white paper tone, a muted indigo (ai-zome) blue as the single accent color, with a touch of kaki (persimmon) rust-orange used sparingly for callouts
-- **Format:** PDF (print-ready + GoodNotes/iPad-annotatable with clickable tabs) and a parallel Notion template
+- **Format:** PDF (print-ready + GoodNotes/iPad-annotatable with clickable tabs)
 - **Layout:** generous negative space ("ma"), subtle paper-grain texture on backgrounds, thin single-weight brush-line dish illustrations instead of photos or clipart, asymmetric card grid rather than a rigid symmetric grid, consistent header/footer system across all pages
 
 ## Etsy Listing Copy
 
-**Title:** Japanese Recipe Meal Planner | Weekly Dinner Plan & Grocery List Printable | Digital Download PDF + Notion Template
+**Title:** Japanese Recipe Meal Planner | Weekly Dinner Plan & Grocery List Printable | Digital Download PDF
 
-**Tags:** japanese recipes, meal planner printable, weekly meal plan, grocery list printable, digital download, notion template, asian recipes, dinner planner, recipe cards, printable planner
+**Tags:** japanese recipes, meal planner printable, weekly meal plan, grocery list printable, digital download, asian recipes, dinner planner, recipe cards, printable planner
 
 **Description draft:**
-> Bring the flavors of Japan to your weekly dinner routine. This digital bundle includes a 7-day dinner plan, a categorized grocery list, and 8 recipe cards for beloved Japanese home-cooking dishes — from Chicken Katsu to Shoyu Ramen. Delivered as a print-ready PDF (with clickable tabs for GoodNotes/iPad) and a Notion template. Instant digital download, no physical item shipped.
+> Bring the flavors of Japan to your weekly dinner routine. This digital bundle includes a 7-day dinner plan, a categorized grocery list, and 8 recipe cards for beloved Japanese home-cooking dishes — from Chicken Katsu to Shoyu Ramen. Delivered as a print-ready PDF (with clickable tabs for GoodNotes/iPad). Instant digital download, no physical item shipped.
 
 **Suggested price:** $7–9 (validate against 5–10 comparable Etsy listings manually before finalizing — Etsy blocks automated price scraping)

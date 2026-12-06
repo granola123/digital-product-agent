@@ -1,6 +1,6 @@
 # Taste of Pakistan — 7-Day Meal Plan & Recipe Card Bundle
 
-One of the cuisine packs in the International Food Recipe Collection launch bundle (Bundle 29). Digital download bundle (PDF + Notion). English content for the Etsy/global market.
+One of the cuisine packs in the International Food Recipe Collection launch bundle (Bundle 29). Digital download bundle (PDF). English content for the Etsy/global market.
 
 ## Weekly Dinner Plan
 
@@ -281,16 +281,16 @@ Golden-fried milk dumplings that turn deep mahogany-brown as they cook, then soa
 ## Design Spec
 
 - **Palette:** A genuine Pakistani palette built from scratch — a warm masala/paprika red primary (`#B8472A`), a golden turmeric secondary (`#C9932E`) that alternates with the red on card rims, and a deep emerald green (`#1B6B3F`) nodding to the Pakistan flag, used sparingly for "easy" tags — against the shared warm parchment-cream card paper. Modern/minimal execution — no clichéd stock "ethnic" clipart.
-- **Format:** PDF (print-ready + GoodNotes/iPad-annotatable with clickable tabs) and a parallel Notion template
+- **Format:** PDF (print-ready + GoodNotes/iPad-annotatable with clickable tabs)
 - **Layout:** card-grid recipe pages, iconized ingredient tags, consistent header/footer system across all pages
 
 ## Etsy Listing Copy
 
-**Title:** Pakistani Recipe Meal Planner | Chicken Karahi, Biryani & Kebab Weekly Dinner Plan + Grocery List Printable | Digital Download PDF + Notion Template
+**Title:** Pakistani Recipe Meal Planner | Chicken Karahi, Biryani & Kebab Weekly Dinner Plan + Grocery List Printable | Digital Download PDF
 
-**Tags:** pakistani recipes, meal planner printable, weekly meal plan, biryani recipe, grocery list printable, digital download, south asian recipes, dinner planner, recipe cards, notion template
+**Tags:** pakistani recipes, meal planner printable, weekly meal plan, biryani recipe, grocery list printable, digital download, south asian recipes, dinner planner, recipe cards
 
 **Description draft:**
-> Bring the smoky charcoal char of seekh kebabs, the saffron-steamed layers of a proper dum biryani, and the deep tomato-ginger sizzle of chicken karahi to your weekly dinner rotation. This digital bundle includes a 7-day dinner plan, a categorized grocery list, and 8 recipe cards for beloved Pakistani dishes — from restaurant-style Chicken Karahi to hand-shaped Chapli Kebab to rose-syrup-soaked Gulab Jamun for dessert. Every recipe is scaled for 1–4 servings and written for real weeknights: no all-day marinades, no specialty equipment. Delivered as a print-ready PDF (with clickable tabs for GoodNotes/iPad) and a Notion template. Instant digital download, no physical item shipped.
+> Bring the smoky charcoal char of seekh kebabs, the saffron-steamed layers of a proper dum biryani, and the deep tomato-ginger sizzle of chicken karahi to your weekly dinner rotation. This digital bundle includes a 7-day dinner plan, a categorized grocery list, and 8 recipe cards for beloved Pakistani dishes — from restaurant-style Chicken Karahi to hand-shaped Chapli Kebab to rose-syrup-soaked Gulab Jamun for dessert. Every recipe is scaled for 1–4 servings and written for real weeknights: no all-day marinades, no specialty equipment. Delivered as a print-ready PDF (with clickable tabs for GoodNotes/iPad). Instant digital download, no physical item shipped.
 
 **Suggested price:** $7–9 (validate against 5–10 comparable Etsy listings manually before finalizing — Etsy blocks automated price scraping; treat this as a starting hypothesis, not a final number)

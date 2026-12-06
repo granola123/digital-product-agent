@@ -1,6 +1,6 @@
 # Taste of Peru — 7-Day Meal Plan & Recipe Card Bundle
 
-One of a growing set of cuisine packs in the International Food Recipe Collection launch bundle. Digital download bundle (PDF + Notion). English content for the Etsy/global market.
+One of a growing set of cuisine packs in the International Food Recipe Collection launch bundle. Digital download bundle (PDF). English content for the Etsy/global market.
 
 **A note on ingredients:** Peruvian cooking leans on a handful of chile pastes that do most of the flavor work — **ají amarillo paste** (fruity, medium-hot yellow chile — the backbone of half this week) and **ají panca paste** (smoky, mild dried red chile, used in the Pollo a la Brasa marinade). Both are increasingly stocked in the Latin/international aisle of larger supermarkets, or easy to order online (jarred, not fresh, is completely normal to use). If you truly can't find ají panca, a mix of smoked paprika and a pinch of cayenne gets you close enough for a weeknight. Seco de Res traditionally uses **chicha de jora** (fermented corn beer) — we've built the grocery list and recipe around a dark beer substitute, which is what most Peruvian home cooks outside Peru use anyway.
 
@@ -261,16 +261,16 @@ All ingredient tables below are scaled for 1 / 2 / 3 / 4 servings.
 ## Design Spec
 
 - **Palette:** deep chicha-morada purple-black as the dark stage ground, a bold Andean red as the primary accent, a warm corn-gold as the secondary accent, and a muted plum (echoing chicha morada, Peru's purple-corn drink) as the sparingly-used tertiary tone. Drawn from Inca red textiles, dried corn, and purple corn — deliberately distinct from Ethiopia's coffee-brown/berbere-red pairing and every other pack in the series so far.
-- **Format:** PDF (print-ready + GoodNotes/iPad-annotatable with clickable tabs) and a parallel Notion template
+- **Format:** PDF (print-ready + GoodNotes/iPad-annotatable with clickable tabs)
 - **Layout:** card-grid recipe pages, iconized ingredient tags, consistent header/footer system across all pages — same layout system as the rest of the series so all packs read as a matched collection.
 
 ## Etsy Listing Copy
 
-**Title:** Peruvian Recipe Meal Planner | Weekly Dinner Plan & Grocery List Printable | Digital Download PDF + Notion Template
+**Title:** Peruvian Recipe Meal Planner | Weekly Dinner Plan & Grocery List Printable | Digital Download PDF
 
-**Tags:** peruvian recipes, meal planner printable, weekly meal plan, grocery list printable, digital download, notion template, south american recipes, dinner planner, recipe cards, printable planner
+**Tags:** peruvian recipes, meal planner printable, weekly meal plan, grocery list printable, digital download, south american recipes, dinner planner, recipe cards, printable planner
 
 **Description draft:**
-> Bring the bold citrus, chile, and Andean-Incan flavors of Peru to your weekly dinner routine. This digital bundle includes a 7-day dinner plan, a categorized grocery list, and 8 recipe cards for classic Peruvian dishes — from Lomo Saltado and creamy Ají de Gallina to no-cook Ceviche Clásico, Causa Rellena, and Pollo a la Brasa with ají verde, plus a bonus Picarones recipe for dessert. Delivered as a print-ready PDF (with clickable tabs for GoodNotes/iPad) and a Notion template. Instant digital download, no physical item shipped. Note: two chile pastes (ají amarillo, ají panca) are easiest to find at a Latin/international grocery store or online.
+> Bring the bold citrus, chile, and Andean-Incan flavors of Peru to your weekly dinner routine. This digital bundle includes a 7-day dinner plan, a categorized grocery list, and 8 recipe cards for classic Peruvian dishes — from Lomo Saltado and creamy Ají de Gallina to no-cook Ceviche Clásico, Causa Rellena, and Pollo a la Brasa with ají verde, plus a bonus Picarones recipe for dessert. Delivered as a print-ready PDF (with clickable tabs for GoodNotes/iPad). Instant digital download, no physical item shipped. Note: two chile pastes (ají amarillo, ají panca) are easiest to find at a Latin/international grocery store or online.
 
 **Suggested price:** $7–9 (validate against 5–10 comparable Etsy listings manually before finalizing — Etsy blocks automated price scraping; this is a hypothesis, not a decision)

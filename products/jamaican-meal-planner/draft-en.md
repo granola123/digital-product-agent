@@ -1,6 +1,6 @@
 # Taste of Jamaica & the Caribbean — 7-Day Meal Plan & Recipe Card Bundle
 
-One of a growing set of cuisine packs in the International Food Recipe Collection launch bundle. Digital download bundle (PDF + Notion). English content for the Etsy/global market.
+One of a growing set of cuisine packs in the International Food Recipe Collection launch bundle. Digital download bundle (PDF). English content for the Etsy/global market.
 
 **A note on ingredients:** Jamaican cooking leans on a handful of ingredients that a regular supermarket may not carry: **scotch bonnet peppers** (the signature Caribbean chile — habanero is the closest swap if you can't find one), **browning sauce** (caramelized-sugar seasoning liquid, sold as "Grace Browning" — or make your own by melting brown sugar until dark before adding your meat), **Jamaican curry powder** (noticeably different from Indian curry powder — heavier on turmeric and allspice, lighter on cumin), **salted codfish/saltfish** (dried, heavily salted cod that needs an overnight soak), and **canned ackee** (Jamaica's national fruit — only ever use the canned version outside Jamaica; unripe fresh ackee is genuinely toxic and isn't sold outside the region anyway). All of these are standard stock at a Caribbean or international grocery store, or easy to find online — flagged here honestly so nobody's mid-shop when they realize the corner store doesn't carry scotch bonnets.
 
@@ -275,16 +275,16 @@ All ingredient tables below are scaled for 1 / 2 / 3 / 4 servings.
 ## Design Spec
 
 - **Palette:** deep reggae-green ink on a warm sun-gold cream ground, with scotch-bonnet red as the primary accent and a sun-gold yellow as the secondary/gold accent — pulled straight from the Jamaican flag and scotch bonnet pepper rather than generic tropical clip art (no palm-frond green-and-turquoise beach-postcard look). Deliberately distinct from every brown/copper/olive-leaning pack already in this series (Ethiopian coffee-brown, Turkish copper-and-olive, Moroccan saffron-and-zellige-olive) — the black-green ink plus scotch-bonnet red is the differentiator here.
-- **Format:** PDF (print-ready + GoodNotes/iPad-annotatable with clickable tabs) and a parallel Notion template
+- **Format:** PDF (print-ready + GoodNotes/iPad-annotatable with clickable tabs)
 - **Layout:** card-grid recipe pages, iconized ingredient tags, consistent header/footer system across all pages — same layout system as the rest of the series so all packs read as a matched collection.
 
 ## Etsy Listing Copy
 
-**Title:** Jamaican Caribbean Recipe Meal Planner | Weekly Dinner Plan & Grocery List Printable | Digital Download PDF + Notion Template
+**Title:** Jamaican Caribbean Recipe Meal Planner | Weekly Dinner Plan & Grocery List Printable | Digital Download PDF
 
-**Tags:** jamaican recipes, caribbean recipes, meal planner printable, weekly meal plan, grocery list printable, digital download, notion template, dinner planner, recipe cards, printable planner
+**Tags:** jamaican recipes, caribbean recipes, meal planner printable, weekly meal plan, grocery list printable, digital download, dinner planner, recipe cards, printable planner
 
 **Description draft:**
-> Bring the bold, sunny flavors of Jamaica and the Caribbean to your weekly dinner routine. This digital bundle includes a 7-day dinner plan, a categorized grocery list, and 8 recipe cards for classic Jamaican dishes — from smoky Jerk Chicken and Curry Chicken to the national dish Ackee and Saltfish, fall-apart Oxtail Stew, Escovitch Fish, Brown Stew Chicken, and flaky Beef Patties, plus a bonus Rum Cake. Delivered as a print-ready PDF (with clickable tabs for GoodNotes/iPad) and a Notion template. Instant digital download, no physical item shipped. Note: a few ingredients (scotch bonnet peppers, browning sauce, saltfish, canned ackee) are easiest to find at a Caribbean/international grocery store or online.
+> Bring the bold, sunny flavors of Jamaica and the Caribbean to your weekly dinner routine. This digital bundle includes a 7-day dinner plan, a categorized grocery list, and 8 recipe cards for classic Jamaican dishes — from smoky Jerk Chicken and Curry Chicken to the national dish Ackee and Saltfish, fall-apart Oxtail Stew, Escovitch Fish, Brown Stew Chicken, and flaky Beef Patties, plus a bonus Rum Cake. Delivered as a print-ready PDF (with clickable tabs for GoodNotes/iPad). Instant digital download, no physical item shipped. Note: a few ingredients (scotch bonnet peppers, browning sauce, saltfish, canned ackee) are easiest to find at a Caribbean/international grocery store or online.
 
 **Suggested price:** $7–9 (validate against 5–10 comparable Etsy listings manually before finalizing — Etsy blocks automated price scraping)

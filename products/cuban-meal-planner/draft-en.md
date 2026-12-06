@@ -1,6 +1,6 @@
 # Taste of Cuba — 7-Day Meal Plan & Recipe Card Bundle
 
-One of the cuisine packs in the International Food Recipe Collection launch bundle (Bundle 38). Digital download bundle (PDF + Notion). English content for the Etsy/global market.
+One of the cuisine packs in the International Food Recipe Collection launch bundle (Bundle 38). Digital download bundle (PDF). English content for the Etsy/global market.
 
 ## Weekly Dinner Plan
 
@@ -284,16 +284,16 @@ A silky caramel custard, Cuba's most beloved dessert — sweetened condensed and
 ## Design Spec
 
 - **Palette:** A genuine Havana-inspired palette, retinted from scratch for this bundle — coral-terracotta primary (`#D8492C`, used most, e.g. card rims and price tag), rum-amber gold secondary (`#C68A2E`, alternates with the coral on card rims), and a Caribbean turquoise-teal accent (`#2F7F72`, used sparingly, e.g. "easy" tags) — against a warm cream card paper, with a deep teal-navy "Havana night" dark stage background. Modern/minimal execution — no clichéd cigar/classic-car clipart.
-- **Format:** PDF (print-ready + GoodNotes/iPad-annotatable with clickable tabs) and a parallel Notion template
+- **Format:** PDF (print-ready + GoodNotes/iPad-annotatable with clickable tabs)
 - **Layout:** card-grid recipe pages, iconized ingredient tags, consistent header/footer system across all pages
 
 ## Etsy Listing Copy
 
-**Title:** Cuban Recipe Meal Planner | Weekly Dinner Plan & Grocery List Printable | Digital Download PDF + Notion Template
+**Title:** Cuban Recipe Meal Planner | Weekly Dinner Plan & Grocery List Printable | Digital Download PDF
 
-**Tags:** cuban recipes, meal planner printable, weekly meal plan, grocery list printable, digital download, notion template, latin recipes, dinner planner, recipe cards, printable planner
+**Tags:** cuban recipes, meal planner printable, weekly meal plan, grocery list printable, digital download, latin recipes, dinner planner, recipe cards, printable planner
 
 **Description draft:**
-> Bring a week of real Cuban home cooking to your table. This digital bundle serves up a 7-day dinner plan built around beloved Cuban classics — Ropa Vieja, the shredded beef dish that's practically the national plate, savory Picadillo spooned over rice, one-pot Arroz con Pollo, and a Sunday tamale-making project the whole family can join in on. Includes a categorized grocery list and 8 illustrated recipe cards, scaled from 1 to 4 servings. Delivered as a print-ready PDF (with clickable tabs for GoodNotes/iPad) and a Notion template. Instant digital download, no physical item shipped. Real Cuban flavor, weeknight-doable at home.
+> Bring a week of real Cuban home cooking to your table. This digital bundle serves up a 7-day dinner plan built around beloved Cuban classics — Ropa Vieja, the shredded beef dish that's practically the national plate, savory Picadillo spooned over rice, one-pot Arroz con Pollo, and a Sunday tamale-making project the whole family can join in on. Includes a categorized grocery list and 8 illustrated recipe cards, scaled from 1 to 4 servings. Delivered as a print-ready PDF (with clickable tabs for GoodNotes/iPad). Instant digital download, no physical item shipped. Real Cuban flavor, weeknight-doable at home.
 
 **Suggested price:** $7–9 (validate against 5–10 comparable Etsy listings manually before finalizing — this is a starting hypothesis, not a final decision; Etsy blocks automated price scraping so use the price-research worksheet to confirm)

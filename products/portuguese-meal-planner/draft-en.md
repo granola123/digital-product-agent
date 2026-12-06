@@ -1,6 +1,6 @@
 # Taste of Portugal — 7-Day Meal Plan & Recipe Card Bundle
 
-Bundle 26 in the "Taste of ___" world-cuisine meal-planner series. Digital download bundle (PDF + Notion). English content for the Etsy/global market.
+Bundle 26 in the "Taste of ___" world-cuisine meal-planner series. Digital download bundle (PDF). English content for the Etsy/global market.
 
 ## Weekly Dinner Plan
 
@@ -228,16 +228,16 @@ All ingredient tables below are scaled for 1 / 2 / 3 / 4 servings.
 ## Design Spec
 
 - **Palette:** Portuguese azulejo coastal warmth — a deep azulejo blue as the primary/dark-stage color (`#1E4C63`, deep `#123544`), a terracotta-clay secondary accent (`#BD5A34`, deep `#8B3F22`) used for card rims and highlights, and an ochre-gold accent (`#C99A3E`, deep `#8A6423`) used sparingly for tags and small details. Modern/minimal execution — avoid clichéd stock "tourist tile" clipart.
-- **Format:** PDF (print-ready + GoodNotes/iPad-annotatable with clickable tabs) and a parallel Notion template
+- **Format:** PDF (print-ready + GoodNotes/iPad-annotatable with clickable tabs)
 - **Layout:** card-grid recipe pages, iconized ingredient tags, consistent header/footer system across all pages
 
 ## Etsy Listing Copy
 
-**Title:** Portuguese Recipe Meal Planner | Weekly Dinner Plan & Grocery List Printable | Digital Download PDF + Notion Template
+**Title:** Portuguese Recipe Meal Planner | Weekly Dinner Plan & Grocery List Printable | Digital Download PDF
 
-**Tags:** portuguese recipes, meal planner printable, weekly meal plan, grocery list printable, digital download, notion template, european recipes, dinner planner, recipe cards, printable planner
+**Tags:** portuguese recipes, meal planner printable, weekly meal plan, grocery list printable, digital download, european recipes, dinner planner, recipe cards, printable planner
 
 **Description draft:**
-> Bring the coastal flavors of Portugal to your weekly dinner routine. This digital bundle includes a 7-day dinner plan, a categorized grocery list, and 8 recipe cards for classic Portuguese dishes — from Bacalhau à Brás to Pastéis de Nata. Delivered as a print-ready PDF (with clickable tabs for GoodNotes/iPad) and a Notion template. Instant digital download, no physical item shipped.
+> Bring the coastal flavors of Portugal to your weekly dinner routine. This digital bundle includes a 7-day dinner plan, a categorized grocery list, and 8 recipe cards for classic Portuguese dishes — from Bacalhau à Brás to Pastéis de Nata. Delivered as a print-ready PDF (with clickable tabs for GoodNotes/iPad). Instant digital download, no physical item shipped.
 
 **Suggested price:** $7–9 (validate against 5–10 comparable Etsy listings manually before finalizing — Etsy blocks automated price scraping)

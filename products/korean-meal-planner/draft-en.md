@@ -1,6 +1,6 @@
 # Taste of Korea — 7-Day Meal Plan & Recipe Card Bundle
 
-One of 7 cuisine packs in the International Food Recipe Collection launch bundle. Digital download bundle (PDF + Notion). English content for the Etsy/global market.
+One of 7 cuisine packs in the International Food Recipe Collection launch bundle. Digital download bundle (PDF). English content for the Etsy/global market.
 
 ## Weekly Dinner Plan
 
@@ -255,16 +255,16 @@ All ingredient tables below are scaled for 1 / 2 / 3 / 4 servings.
 ## Design Spec
 
 - **Palette:** warm ivory background, deep charcoal-black text, a muted terracotta/clay accent (inspired by traditional onggi earthenware pots, not flag-red), and a soft sage green secondary — a restrained, modern Seoul-café palette rather than red/blue taegeuk colors or hanbok-pattern clipart
-- **Format:** PDF (print-ready + GoodNotes/iPad-annotatable with clickable tabs) and a parallel Notion template
+- **Format:** PDF (print-ready + GoodNotes/iPad-annotatable with clickable tabs)
 - **Layout:** card-grid recipe pages, minimal line-art ingredient icons (no cartoon clipart), clean sans-serif type pairing with a single subtle serif for dish names, consistent header/footer system across all pages — the overall feel should read closer to a specialty coffee shop's brand book than a tourist souvenir
 
 ## Etsy Listing Copy
 
-**Title:** Korean Recipe Meal Planner | Weekly Dinner Plan & Grocery List Printable | K-Food Digital Download PDF + Notion Template
+**Title:** Korean Recipe Meal Planner | Weekly Dinner Plan & Grocery List Printable | K-Food Digital Download PDF
 
-**Tags:** korean recipes, k-food, kdrama food, meal planner printable, weekly meal plan, grocery list printable, digital download, notion template, asian recipes, korean cooking, dinner planner, recipe cards
+**Tags:** korean recipes, k-food, kdrama food, meal planner printable, weekly meal plan, grocery list printable, digital download, asian recipes, korean cooking, dinner planner, recipe cards
 
 **Description draft:**
-> Bring the flavors of Korea to your weekly dinner routine. This digital bundle includes a 7-day dinner plan, a categorized grocery list, and 8 recipe cards for beloved Korean home-cooking classics — from Bulgogi to Bibimbap, plus a bonus Hotteok recipe for dessert. Every recipe is written for real home kitchens, with clear ingredient amounts scaled for 1–4 servings and step-by-step instructions anyone can follow. Delivered as a print-ready PDF (with clickable tabs for GoodNotes/iPad) and a Notion template. Instant digital download, no physical item shipped.
+> Bring the flavors of Korea to your weekly dinner routine. This digital bundle includes a 7-day dinner plan, a categorized grocery list, and 8 recipe cards for beloved Korean home-cooking classics — from Bulgogi to Bibimbap, plus a bonus Hotteok recipe for dessert. Every recipe is written for real home kitchens, with clear ingredient amounts scaled for 1–4 servings and step-by-step instructions anyone can follow. Delivered as a print-ready PDF (with clickable tabs for GoodNotes/iPad). Instant digital download, no physical item shipped.
 
 **Suggested price:** $7–9 (validate against 5–10 comparable Etsy listings manually before finalizing — Etsy blocks automated price scraping)

@@ -1,6 +1,6 @@
 # Taste of Sri Lanka — 7-Day Meal Plan & Recipe Card Bundle
 
-One of the cuisine packs in the International Food Recipe Collection launch bundle (Bundle 30). Digital download bundle (PDF + Notion). English content for the Etsy/global market.
+One of the cuisine packs in the International Food Recipe Collection launch bundle (Bundle 30). Digital download bundle (PDF). English content for the Etsy/global market.
 
 ## Weekly Dinner Plan
 
@@ -271,16 +271,16 @@ A silky, deeply caramelized custard — Sri Lanka's take on crème caramel — b
 ## Design Spec
 
 - **Palette:** Sri Lankan coast-and-spice-garden — a tropical ocean-turquoise primary (`#0E8484`), a warm coconut-and-cinnamon brown secondary (`#A9652E`), and a deep curry-leaf green accent (`#3C6B3F`) used sparingly, against warm coconut-cream card paper. Modern/minimal execution — no clichéd stock "tropical" clipart.
-- **Format:** PDF (print-ready + GoodNotes/iPad-annotatable with clickable tabs) and a parallel Notion template
+- **Format:** PDF (print-ready + GoodNotes/iPad-annotatable with clickable tabs)
 - **Layout:** card-grid recipe pages, iconized ingredient tags, consistent header/footer system across all pages
 
 ## Etsy Listing Copy
 
-**Title:** Sri Lankan Recipe Meal Planner | Weekly Dinner Plan & Grocery List Printable | Digital Download PDF + Notion Template
+**Title:** Sri Lankan Recipe Meal Planner | Weekly Dinner Plan & Grocery List Printable | Digital Download PDF
 
-**Tags:** sri lankan recipes, meal planner printable, weekly meal plan, grocery list printable, digital download, notion template, south asian recipes, curry recipes printable, dinner planner, recipe cards
+**Tags:** sri lankan recipes, meal planner printable, weekly meal plan, grocery list printable, digital download, south asian recipes, curry recipes printable, dinner planner, recipe cards
 
 **Description draft:**
-> Bring the coconut-and-curry-leaf flavors of Sri Lanka to your weekly dinner routine. This digital bundle includes a 7-day dinner plan, a categorized grocery list, and 8 recipe cards for beloved Sri Lankan dishes — from a slow-simmered chicken curry perfumed with roasted spices, to lacy-edged egg hoppers with a soft, spongy center, to the sizzling street-food chaos of kottu roti. Delivered as a print-ready PDF (with clickable tabs for GoodNotes/iPad) and a Notion template. Instant digital download, no physical item shipped.
+> Bring the coconut-and-curry-leaf flavors of Sri Lanka to your weekly dinner routine. This digital bundle includes a 7-day dinner plan, a categorized grocery list, and 8 recipe cards for beloved Sri Lankan dishes — from a slow-simmered chicken curry perfumed with roasted spices, to lacy-edged egg hoppers with a soft, spongy center, to the sizzling street-food chaos of kottu roti. Delivered as a print-ready PDF (with clickable tabs for GoodNotes/iPad). Instant digital download, no physical item shipped.
 
 **Suggested price:** $7–9 (validate against 5–10 comparable Etsy listings manually before finalizing — Etsy blocks automated price scraping; treat this as a starting hypothesis, not the final price)

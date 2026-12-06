@@ -1,6 +1,6 @@
 # Taste of Italy — 7-Day Meal Plan & Recipe Card Bundle
 
-One of 7 cuisine packs in the International Food Recipe Collection launch bundle. Digital download bundle (PDF + Notion). English content for the Etsy/global market.
+One of 7 cuisine packs in the International Food Recipe Collection launch bundle. Digital download bundle (PDF). English content for the Etsy/global market.
 
 ## Weekly Dinner Plan
 
@@ -250,16 +250,16 @@ All ingredient tables below are scaled for 1 / 2 / 3 / 4 servings. Visual mockup
 
 - **Palette:** warm terracotta/burnt sienna as the primary accent, muted olive green as secondary, a warm cream/parchment background, and deep charcoal ink for text — pulled from Amalfi ceramics and Tuscan hillsides rather than flag colors, red-checkered tablecloths, or wine-bottle clipart. A small warm gold-ochre highlight is used sparingly for dividers and icons.
 - **Typography:** a modern humanist serif for headers (editorial, Milan-type-foundry feel) paired with a clean, neutral sans-serif for body text and ingredient tables.
-- **Format:** PDF (print-ready + GoodNotes/iPad-annotatable with clickable tabs) and a parallel Notion template.
+- **Format:** PDF (print-ready + GoodNotes/iPad-annotatable with clickable tabs).
 - **Layout:** card-grid recipe pages, iconized ingredient tags, consistent header/footer system across all pages — same structural system as the Thai pilot so the two packs feel like siblings in a series, not one-offs.
 
 ## Etsy Listing Copy
 
-**Title:** Italian Recipe Meal Planner | Weekly Dinner Plan & Grocery List Printable | Digital Download PDF + Notion Template
+**Title:** Italian Recipe Meal Planner | Weekly Dinner Plan & Grocery List Printable | Digital Download PDF
 
-**Tags:** italian recipes, meal planner printable, weekly meal plan, grocery list printable, digital download, notion template, pasta recipes, dinner planner, recipe cards, printable planner, italian dinner recipes
+**Tags:** italian recipes, meal planner printable, weekly meal plan, grocery list printable, digital download, pasta recipes, dinner planner, recipe cards, printable planner, italian dinner recipes
 
 **Description draft:**
-> Bring the flavors of Italy to your weekly dinner routine. This digital bundle includes a 7-day dinner plan, a categorized grocery list, and 8 recipe cards for classic Italian dishes — from Bolognese and Osso Buco to homemade Margherita Pizza and Tiramisu. Delivered as a print-ready PDF (with clickable tabs for GoodNotes/iPad) and a Notion template. Instant digital download, no physical item shipped.
+> Bring the flavors of Italy to your weekly dinner routine. This digital bundle includes a 7-day dinner plan, a categorized grocery list, and 8 recipe cards for classic Italian dishes — from Bolognese and Osso Buco to homemade Margherita Pizza and Tiramisu. Delivered as a print-ready PDF (with clickable tabs for GoodNotes/iPad). Instant digital download, no physical item shipped.
 
 **Suggested price:** $7–9 (validate against 5–10 comparable Etsy listings manually before finalizing — Etsy blocks automated price scraping)

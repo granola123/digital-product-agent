@@ -1,6 +1,6 @@
 # Taste of West Africa — 7-Day Meal Plan & Recipe Card Bundle
 
-One of the cuisine packs in the International Food Recipe Collection launch bundle (Bundle 36). Digital download bundle (PDF + Notion). English content for the Etsy/global market. Covers home-style Nigerian and Ghanaian dinners.
+One of the cuisine packs in the International Food Recipe Collection launch bundle (Bundle 36). Digital download bundle (PDF). English content for the Etsy/global market. Covers home-style Nigerian and Ghanaian dinners.
 
 ## Weekly Dinner Plan
 
@@ -251,17 +251,17 @@ Small, crunchy nuggets of nutmeg-scented fried dough, golden and shatteringly cr
 ## Design Spec
 
 - **Palette:** A genuine West African palette, retinted from scratch for this bundle — jollof terracotta-rust primary (`#C1440C`), deep gold/ochre secondary (`#D9A428`, alternates with the terracotta on card rims), and a kente-inspired indigo accent (`#3A3785`, used sparingly, e.g. "easy" tags) — against warm parchment-cream card paper. Modern/minimal execution, no clichéd stock "safari" clipart.
-- **Format:** PDF (print-ready + GoodNotes/iPad-annotatable with clickable tabs) and a parallel Notion template
+- **Format:** PDF (print-ready + GoodNotes/iPad-annotatable with clickable tabs)
 - **Layout:** card-grid recipe pages, iconized ingredient tags, consistent header/footer system across all pages
 
 ## Etsy Listing Copy
 
-**Title:** West African Recipe Meal Planner | Nigerian & Ghanaian Weekly Dinner Plan & Grocery List Printable | Digital Download PDF + Notion Template
+**Title:** West African Recipe Meal Planner | Nigerian & Ghanaian Weekly Dinner Plan & Grocery List Printable | Digital Download PDF
 
-**Tags:** west african recipes, nigerian recipes, ghanaian recipes, meal planner printable, weekly meal plan, grocery list printable, digital download, notion template, jollof rice, dinner planner, recipe cards, printable planner
+**Tags:** west african recipes, nigerian recipes, ghanaian recipes, meal planner printable, weekly meal plan, grocery list printable, digital download, jollof rice, dinner planner, recipe cards, printable planner
 
 **Description draft:**
-> Bring West Africa to your dinner table. This digital bundle serves up a 7-day dinner plan built around real Nigerian and Ghanaian home cooking — smoky, slow-fried Jollof Rice, deeply savory Egusi Soup, peanut-spiced Suya skewers off the grill, silky Groundnut Soup, Ghana's beloved Waakye rice and beans, and a fiery bowl of Pepper Soup. Includes a categorized grocery list and 8 illustrated recipe cards, scaled from 1 to 4 servings, plus a bonus Chin Chin snack recipe. Delivered as a print-ready PDF (with clickable tabs for GoodNotes/iPad) and a Notion template. Instant digital download, no physical item shipped. Bold, authentic West African flavor, weeknight-doable at home.
+> Bring West Africa to your dinner table. This digital bundle serves up a 7-day dinner plan built around real Nigerian and Ghanaian home cooking — smoky, slow-fried Jollof Rice, deeply savory Egusi Soup, peanut-spiced Suya skewers off the grill, silky Groundnut Soup, Ghana's beloved Waakye rice and beans, and a fiery bowl of Pepper Soup. Includes a categorized grocery list and 8 illustrated recipe cards, scaled from 1 to 4 servings, plus a bonus Chin Chin snack recipe. Delivered as a print-ready PDF (with clickable tabs for GoodNotes/iPad). Instant digital download, no physical item shipped. Bold, authentic West African flavor, weeknight-doable at home.
 
 **Suggested price:** $7–9 (validate against 5–10 comparable Etsy listings manually before finalizing — this is a starting hypothesis, not a final decision; Etsy blocks automated price scraping so use the price-research worksheet to confirm)
 

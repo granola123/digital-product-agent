@@ -1,6 +1,6 @@
 # Taste of Colombia — 7-Day Meal Plan & Recipe Card Bundle
 
-One of the cuisine packs in the International Food Recipe Collection launch bundle (Bundle 39). Digital download bundle (PDF + Notion). English content for the Etsy/global market.
+One of the cuisine packs in the International Food Recipe Collection launch bundle (Bundle 39). Digital download bundle (PDF). English content for the Etsy/global market.
 
 ## Weekly Dinner Plan
 
@@ -263,16 +263,16 @@ A light sponge cake soaked through with a mixture of three milks until every bit
 ## Design Spec
 
 - **Palette:** A genuine warm Colombian palette, retinted from scratch for this bundle — coffee-bean terracotta / clay-red primary (`#B4552A`, used most, e.g. card rims and price tag), deep emerald-jungle green secondary (`#2F6B4F`, alternates with the terracotta on card rims), and a golden marigold-yellow accent (`#D9A62E`, used sparingly, e.g. "easy" tags — a nod to the yellow band of the Colombian flag) — against warm parchment-cream card paper. Modern/minimal execution — no clichéd stock "sombrero and coffee sack" clipart.
-- **Format:** PDF (print-ready + GoodNotes/iPad-annotatable with clickable tabs) and a parallel Notion template
+- **Format:** PDF (print-ready + GoodNotes/iPad-annotatable with clickable tabs)
 - **Layout:** card-grid recipe pages, iconized ingredient tags, consistent header/footer system across all pages
 
 ## Etsy Listing Copy
 
-**Title:** Colombian Recipe Meal Planner | Weekly Dinner Plan & Grocery List Printable | Digital Download PDF + Notion Template
+**Title:** Colombian Recipe Meal Planner | Weekly Dinner Plan & Grocery List Printable | Digital Download PDF
 
-**Tags:** colombian recipes, meal planner printable, weekly meal plan, grocery list printable, digital download, notion template, latin american recipes, dinner planner, recipe cards, printable planner
+**Tags:** colombian recipes, meal planner printable, weekly meal plan, grocery list printable, digital download, latin american recipes, dinner planner, recipe cards, printable planner
 
 **Description draft:**
-> Bring a week of real Colombian home cooking to your table. This digital bundle serves up a 7-day dinner plan built around beloved Colombian classics — a loaded Bandeja Paisa platter, Bogotá's citrusy Ajiaco soup with guascas, a hearty Sancocho de Pollo, and Sunday's slow-braised Sobrebarriga. Includes a categorized grocery list and 8 illustrated recipe cards, scaled from 1 to 4 servings, plus a bonus Tres Leches Cake. Delivered as a print-ready PDF (with clickable tabs for GoodNotes/iPad) and a Notion template. Instant digital download, no physical item shipped. Real Colombian flavor, weeknight-doable at home.
+> Bring a week of real Colombian home cooking to your table. This digital bundle serves up a 7-day dinner plan built around beloved Colombian classics — a loaded Bandeja Paisa platter, Bogotá's citrusy Ajiaco soup with guascas, a hearty Sancocho de Pollo, and Sunday's slow-braised Sobrebarriga. Includes a categorized grocery list and 8 illustrated recipe cards, scaled from 1 to 4 servings, plus a bonus Tres Leches Cake. Delivered as a print-ready PDF (with clickable tabs for GoodNotes/iPad). Instant digital download, no physical item shipped. Real Colombian flavor, weeknight-doable at home.
 
 **Suggested price:** $7–9 (validate against 5–10 comparable Etsy listings manually before finalizing — this is a starting hypothesis, not a final decision; Etsy blocks automated price scraping so use the price-research worksheet to confirm)

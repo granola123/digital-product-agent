@@ -1,6 +1,6 @@
 # Taste of Indonesia — 7-Day Meal Plan & Recipe Card Bundle
 
-One of a growing set of cuisine packs in the International Food Recipe Collection launch bundle. Digital download bundle (PDF + Notion). English content for the Etsy/global market.
+One of a growing set of cuisine packs in the International Food Recipe Collection launch bundle. Digital download bundle (PDF). English content for the Etsy/global market.
 
 ## Weekly Dinner Plan
 
@@ -267,16 +267,16 @@ All ingredient tables below are scaled for 1 / 2 / 3 / 4 servings.
 ## Design Spec
 
 - **Palette:** a batik-indigo night sky as the dark ground, warm cabai-merah chili red and kunyit turmeric gold as the two rotating accents, and a muted serai lemongrass green for the "easy" tags — pulled from Javanese batik indigo dye, market chili stalls, and turmeric rice rather than literal wayang puppets or volcano clip art. Distinct from the Turkish pack's warm-brown/copper palette and the Thai pilot's teal-dark ground already in this series.
-- **Format:** PDF (print-ready + GoodNotes/iPad-annotatable with clickable tabs) and a parallel Notion template
+- **Format:** PDF (print-ready + GoodNotes/iPad-annotatable with clickable tabs)
 - **Layout:** card-grid recipe pages, iconized ingredient tags, consistent header/footer system across all pages — same layout system as the rest of the series so all packs read as a matched collection.
 
 ## Etsy Listing Copy
 
-**Title:** Indonesian Recipe Meal Planner | Weekly Dinner Plan & Grocery List Printable | Digital Download PDF + Notion Template
+**Title:** Indonesian Recipe Meal Planner | Weekly Dinner Plan & Grocery List Printable | Digital Download PDF
 
-**Tags:** indonesian recipes, meal planner printable, weekly meal plan, grocery list printable, digital download, notion template, southeast asian recipes, dinner planner, recipe cards, printable planner
+**Tags:** indonesian recipes, meal planner printable, weekly meal plan, grocery list printable, digital download, southeast asian recipes, dinner planner, recipe cards, printable planner
 
 **Description draft:**
-> Bring the flavors of Indonesia to your weekly dinner routine. This digital bundle includes a 7-day dinner plan, a categorized grocery list, and 8 recipe cards for classic Indonesian dishes — from Nasi Goreng and Sate Ayam to a weekend-special Beef Rendang and Gado-Gado. Delivered as a print-ready PDF (with clickable tabs for GoodNotes/iPad) and a Notion template. Instant digital download, no physical item shipped.
+> Bring the flavors of Indonesia to your weekly dinner routine. This digital bundle includes a 7-day dinner plan, a categorized grocery list, and 8 recipe cards for classic Indonesian dishes — from Nasi Goreng and Sate Ayam to a weekend-special Beef Rendang and Gado-Gado. Delivered as a print-ready PDF (with clickable tabs for GoodNotes/iPad). Instant digital download, no physical item shipped.
 
 **Suggested price:** $7–9 (validate against 5–10 comparable Etsy listings manually before finalizing — Etsy blocks automated price scraping)

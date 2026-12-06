@@ -1,6 +1,6 @@
 # Taste of Lebanon — 7-Day Meal Plan & Recipe Card Bundle
 
-One of a growing set of cuisine packs in the International Food Recipe Collection launch bundle. Digital download bundle (PDF + Notion). English content for the Etsy/global market.
+One of a growing set of cuisine packs in the International Food Recipe Collection launch bundle. Digital download bundle (PDF). English content for the Etsy/global market.
 
 **A note on ingredients:** Lebanese home cooking leans on a handful of pantry staples that aren't in every regular supermarket — **fine bulgur (#1 grind)**, **freekeh** (smoky cracked green wheat), **Lebanese 7-spice (baharat)**, and **rose water or orange blossom water** for the baklava syrup. All of these are easy to find at a Middle Eastern/international grocery store or online, and 7-spice can be substituted with ground allspice in a pinch (noted in the recipes below). We're flagging this honestly rather than pretending every ingredient here lives on a regular supermarket shelf — it doesn't, and pretending otherwise sets buyers up to be annoyed mid-shop.
 
@@ -234,16 +234,16 @@ All ingredient tables below are scaled for 1 / 2 / 3 / 4 servings.
 ## Design Spec
 
 - **Palette:** warm olive green, sumac-berry red, and a muted brass/gold on a warm limestone-cream ground — drawn from Lebanon's olive groves, the ruby-red sumac sprinkled over fattoush and grilled meats, and the brass coffee dallahs and mezze trays of a Beirut table, rather than cedar-tree or flag clip art. Deliberately distinct from the Moroccan pack's saffron-and-zellige-olive combination and the Turkish pack's copper-and-olive combination already in this series — the sumac-red plus brass-gold combination (instead of copper or saffron) is the differentiator here.
-- **Format:** PDF (print-ready + GoodNotes/iPad-annotatable with clickable tabs) and a parallel Notion template
+- **Format:** PDF (print-ready + GoodNotes/iPad-annotatable with clickable tabs)
 - **Layout:** card-grid recipe pages, iconized ingredient tags, consistent header/footer system across all pages — same layout system as the rest of the series so all packs read as a matched collection.
 
 ## Etsy Listing Copy
 
-**Title:** Lebanese Recipe Meal Planner | Weekly Dinner Plan & Grocery List Printable | Digital Download PDF + Notion Template
+**Title:** Lebanese Recipe Meal Planner | Weekly Dinner Plan & Grocery List Printable | Digital Download PDF
 
-**Tags:** lebanese recipes, meal planner printable, weekly meal plan, grocery list printable, digital download, notion template, middle eastern recipes, dinner planner, recipe cards, printable planner
+**Tags:** lebanese recipes, meal planner printable, weekly meal plan, grocery list printable, digital download, middle eastern recipes, dinner planner, recipe cards, printable planner
 
 **Description draft:**
-> Bring the bold, herby, sesame-and-sumac flavors of Lebanon to your weekly dinner routine. This digital bundle includes a 7-day dinner plan, a categorized grocery list, and 8 recipe cards for classic Levantine dishes — from Chicken Shawarma and Kafta Kebab to Kibbeh bil Sanieh, Maqluba, and a rose-water Baklava for dessert. Delivered as a print-ready PDF (with clickable tabs for GoodNotes/iPad) and a Notion template. Instant digital download, no physical item shipped. Note: a few ingredients (fine bulgur, freekeh, Lebanese 7-spice) are easiest to find at a Middle Eastern/international grocery store or online.
+> Bring the bold, herby, sesame-and-sumac flavors of Lebanon to your weekly dinner routine. This digital bundle includes a 7-day dinner plan, a categorized grocery list, and 8 recipe cards for classic Levantine dishes — from Chicken Shawarma and Kafta Kebab to Kibbeh bil Sanieh, Maqluba, and a rose-water Baklava for dessert. Delivered as a print-ready PDF (with clickable tabs for GoodNotes/iPad). Instant digital download, no physical item shipped. Note: a few ingredients (fine bulgur, freekeh, Lebanese 7-spice) are easiest to find at a Middle Eastern/international grocery store or online.
 
 **Suggested price:** $7–9 (validate against 5–10 comparable Etsy listings manually before finalizing — Etsy blocks automated price scraping)

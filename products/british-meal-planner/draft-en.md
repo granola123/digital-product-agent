@@ -1,6 +1,6 @@
 # Taste of Britain — 7-Day Meal Plan & Recipe Card Bundle
 
-Bundle 25 of the International Food Recipe Collection. Digital download bundle (PDF + Notion). English content for the Etsy/global market.
+Bundle 25 of the International Food Recipe Collection. Digital download bundle (PDF). English content for the Etsy/global market.
 
 ## Weekly Dinner Plan
 
@@ -263,16 +263,16 @@ All ingredient tables below are scaled for 1 / 2 / 3 / 4 servings.
 ## Design Spec
 
 - **Palette:** British pub warmth — deep racing-green primary (`#1B4D3E`, deep tone `#123328`), brass/warm-gold secondary (`#C9A227`, deep tone `#8C6D13`), brick-red accent used sparingly (`#A63A2E`, deep tone `#7C2A21`). Modern/minimal execution — avoid clichéd Union Jack clipart or stock "cottage kitchen" imagery.
-- **Format:** PDF (print-ready + GoodNotes/iPad-annotatable with clickable tabs) and a parallel Notion template
+- **Format:** PDF (print-ready + GoodNotes/iPad-annotatable with clickable tabs)
 - **Layout:** card-grid recipe pages, iconized ingredient tags, consistent header/footer system across all pages
 
 ## Etsy Listing Copy
 
-**Title:** British Recipe Meal Planner | Weekly Dinner Plan & Grocery List Printable | Digital Download PDF + Notion Template
+**Title:** British Recipe Meal Planner | Weekly Dinner Plan & Grocery List Printable | Digital Download PDF
 
-**Tags:** british recipes, meal planner printable, weekly meal plan, grocery list printable, digital download, notion template, english recipes, dinner planner, recipe cards, printable planner
+**Tags:** british recipes, meal planner printable, weekly meal plan, grocery list printable, digital download, english recipes, dinner planner, recipe cards, printable planner
 
 **Description draft:**
-> Bring classic British comfort food to your weekly dinner routine. This digital bundle includes a 7-day dinner plan, a categorized grocery list, and 8 recipe cards for pub-classic British dishes — from Fish and Chips to Steak and Ale Pie. Delivered as a print-ready PDF (with clickable tabs for GoodNotes/iPad) and a Notion template. Instant digital download, no physical item shipped.
+> Bring classic British comfort food to your weekly dinner routine. This digital bundle includes a 7-day dinner plan, a categorized grocery list, and 8 recipe cards for pub-classic British dishes — from Fish and Chips to Steak and Ale Pie. Delivered as a print-ready PDF (with clickable tabs for GoodNotes/iPad). Instant digital download, no physical item shipped.
 
 **Suggested price:** $7–9 (validate against 5–10 comparable Etsy listings manually before finalizing — Etsy blocks automated price scraping)
